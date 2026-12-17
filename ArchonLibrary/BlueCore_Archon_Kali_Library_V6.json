@@ -1,0 +1,1516 @@
+{
+  "format": "bluecore-archon",
+  "schema_version": 1,
+  "application_version": "1.0.0",
+  "exported_at": "2026-12-16T07:20:55.050375+01:00",
+  "scope": "all_profiles",
+  "profile_count": 57,
+  "command_count": 94,
+  "profiles": [
+    {
+      "name": "Applications - GNOME Disks",
+      "commands": [
+        {
+          "name": "Launch disk manager",
+          "command": "gnome-disks",
+          "description": "Open graphical storage management.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Applications - Xfce Appearance",
+      "commands": [
+        {
+          "name": "Appearance settings",
+          "command": "xfce4-appearance-settings",
+          "description": "Open desktop appearance configuration.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Applications - Xfce Display",
+      "commands": [
+        {
+          "name": "Display settings",
+          "command": "xfce4-display-settings",
+          "description": "Open graphical display configuration.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Applications - Xfce Keyboard",
+      "commands": [
+        {
+          "name": "Keyboard settings",
+          "command": "xfce4-keyboard-settings",
+          "description": "Open keyboard configuration.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Applications - Xfce Mouse",
+      "commands": [
+        {
+          "name": "Mouse settings",
+          "command": "xfce4-mouse-settings",
+          "description": "Open mouse configuration.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Applications - Xfce Screenshooter",
+      "commands": [
+        {
+          "name": "Open screenshot utility",
+          "command": "xfce4-screenshooter",
+          "description": "Open the desktop screenshot utility.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Applications - Xfce Session",
+      "commands": [
+        {
+          "name": "Session settings",
+          "command": "xfce4-session-settings",
+          "description": "Open session and startup configuration.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Applications - Xfce Window Manager",
+      "commands": [
+        {
+          "name": "Window manager settings",
+          "command": "xfwm4-settings",
+          "description": "Open window manager configuration.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cryptography - Certtool",
+      "commands": [
+        {
+          "name": "Certificate information",
+          "command": "certtool --certificate-info --infile \"{certificate}\"",
+          "description": "Inspect local certificate metadata.",
+          "working_directory": "",
+          "variables": [
+            "certificate"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Version",
+          "command": "certtool --version",
+          "description": "Display installed certificate utility version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cryptography - OpenSSL ASN1",
+      "commands": [
+        {
+          "name": "Inspect DER structure",
+          "command": "openssl asn1parse -inform DER -in \"{file}\"",
+          "description": "Inspect ASN.1 encoded local data.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Inspect PEM structure",
+          "command": "openssl asn1parse -inform PEM -in \"{file}\"",
+          "description": "Inspect PEM encoded ASN.1 data.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cryptography - OpenSSL Public Keys",
+      "commands": [
+        {
+          "name": "Inspect public key",
+          "command": "openssl pkey -pubin -in \"{public_key}\" -text -noout",
+          "description": "Inspect a local public key.",
+          "working_directory": "",
+          "variables": [
+            "public_key"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Certificate fingerprint",
+          "command": "openssl x509 -in \"{certificate}\" -fingerprint -sha256 -noout",
+          "description": "Calculate a certificate fingerprint.",
+          "working_directory": "",
+          "variables": [
+            "certificate"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Certificate validity",
+          "command": "openssl x509 -in \"{certificate}\" -dates -noout",
+          "description": "Display certificate validity dates.",
+          "working_directory": "",
+          "variables": [
+            "certificate"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Certificate identity",
+          "command": "openssl x509 -in \"{certificate}\" -subject -issuer -noout",
+          "description": "Display certificate subject and issuer.",
+          "working_directory": "",
+          "variables": [
+            "certificate"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Verify certificate",
+          "command": "openssl verify -CAfile \"{ca_certificate}\" \"{certificate}\"",
+          "description": "Verify a local certificate against a specified CA.",
+          "working_directory": "",
+          "variables": [
+            "ca_certificate",
+            "certificate"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Defensive - GRPCheck",
+      "commands": [
+        {
+          "name": "Read-only group consistency",
+          "command": "grpck -r",
+          "description": "Check local group database consistency without changes.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Defensive - Logrotate",
+      "commands": [
+        {
+          "name": "Preview log rotation",
+          "command": "logrotate -d \"{configuration_file}\"",
+          "description": "Inspect log rotation behavior without rotating logs.",
+          "working_directory": "",
+          "variables": [
+            "configuration_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Version",
+          "command": "logrotate --version",
+          "description": "Display installed version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Defensive - PWCheck",
+      "commands": [
+        {
+          "name": "Read-only account consistency",
+          "command": "pwck -r",
+          "description": "Check local account database consistency without changes.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Defensive - Snort Configuration",
+      "commands": [
+        {
+          "name": "Validate configuration",
+          "command": "snort -T -c \"{configuration_file}\"",
+          "description": "Validate a local intrusion detection configuration.",
+          "working_directory": "",
+          "variables": [
+            "configuration_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Version",
+          "command": "snort -V",
+          "description": "Display installed version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Defensive - Sudo Version",
+      "commands": [
+        {
+          "name": "Sudo version",
+          "command": "sudo -V",
+          "description": "Display installed privilege management version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Defensive - Systemd Sysusers",
+      "commands": [
+        {
+          "name": "Configuration inventory",
+          "command": "systemd-sysusers --cat-config",
+          "description": "Display configured system account policies.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Defensive - Systemd Tmpfiles",
+      "commands": [
+        {
+          "name": "Configuration inventory",
+          "command": "systemd-tmpfiles --cat-config",
+          "description": "Display configured temporary file policies.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Defensive - Systemd Verify",
+      "commands": [
+        {
+          "name": "Validate service definition",
+          "command": "systemd-analyze verify \"{unit_file}\"",
+          "description": "Check a local systemd unit definition.",
+          "working_directory": "",
+          "variables": [
+            "unit_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Defensive - Visudo Validation",
+      "commands": [
+        {
+          "name": "Check sudo configuration",
+          "command": "visudo -c",
+          "description": "Validate existing sudo configuration when permitted.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Defensive - YARA Compiler",
+      "commands": [
+        {
+          "name": "Compile detection rules",
+          "command": "yarac \"{rules_file}\" \"{new_output_file}\"",
+          "description": "Compile existing YARA detection rules into a new file.",
+          "working_directory": "",
+          "variables": [
+            "rules_file",
+            "new_output_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Version",
+          "command": "yarac --version",
+          "description": "Display installed compiler version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - DBeaver",
+      "commands": [
+        {
+          "name": "Launch database manager",
+          "command": "dbeaver",
+          "description": "Open the graphical database management environment.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - Git Configuration",
+      "commands": [
+        {
+          "name": "Repository root",
+          "command": "git -C \"{repository}\" rev-parse --show-toplevel",
+          "description": "Identify the root directory of a local repository.",
+          "working_directory": "",
+          "variables": [
+            "repository"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Current branch",
+          "command": "git -C \"{repository}\" branch --show-current",
+          "description": "Display the current branch.",
+          "working_directory": "",
+          "variables": [
+            "repository"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Latest commit",
+          "command": "git -C \"{repository}\" show --stat HEAD",
+          "description": "Display the latest commit summary.",
+          "working_directory": "",
+          "variables": [
+            "repository"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Repository tags",
+          "command": "git -C \"{repository}\" tag -l",
+          "description": "Display local repository tags.",
+          "working_directory": "",
+          "variables": [
+            "repository"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - Graphviz",
+      "commands": [
+        {
+          "name": "Version",
+          "command": "dot -V",
+          "description": "Display installed graph renderer version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Render SVG diagram",
+          "command": "dot -Tsvg \"{graph_file}\" -o \"{new_output_file}\"",
+          "description": "Render a local graph definition to a new SVG file.",
+          "working_directory": "",
+          "variables": [
+            "graph_file",
+            "new_output_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - MariaDB Client",
+      "commands": [
+        {
+          "name": "Client version",
+          "command": "mariadb --version",
+          "description": "Display installed database client version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - PostgreSQL Utilities",
+      "commands": [
+        {
+          "name": "Version",
+          "command": "pg_config --version",
+          "description": "Display PostgreSQL development version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Build configuration",
+          "command": "pg_config --configure",
+          "description": "Display PostgreSQL build configuration.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - PyTest",
+      "commands": [
+        {
+          "name": "Version",
+          "command": "pytest --version",
+          "description": "Display installed test framework version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Run project tests",
+          "command": "pytest -v \"{test_directory}\"",
+          "description": "Run tests from a trusted local project.",
+          "working_directory": "",
+          "variables": [
+            "test_directory"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - Python Unittest",
+      "commands": [
+        {
+          "name": "Run unit tests",
+          "command": "python3 -m unittest discover -s \"{test_directory}\" -v",
+          "description": "Run unit tests from a trusted local project.",
+          "working_directory": "",
+          "variables": [
+            "test_directory"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - Redis CLI",
+      "commands": [
+        {
+          "name": "Client version",
+          "command": "redis-cli --version",
+          "description": "Display installed Redis client version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Electronics - I2C Inventory",
+      "commands": [
+        {
+          "name": "Available I2C buses",
+          "command": "i2cdetect -l",
+          "description": "List local I2C adapters without probing attached devices.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#356b72",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Electronics - OpenOCD",
+      "commands": [
+        {
+          "name": "Version",
+          "command": "openocd --version",
+          "description": "Display installed debugger version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#356b72",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Supported options",
+          "command": "openocd --help",
+          "description": "Display debugger configuration options.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#356b72",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Files - AWK",
+      "commands": [
+        {
+          "name": "Number of records",
+          "command": "awk \"END {print NR}\" \"{file}\"",
+          "description": "Count input records.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "First column",
+          "command": "awk \"{print $1}\" \"{file}\"",
+          "description": "Display the first whitespace-separated column.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Files - Column",
+      "commands": [
+        {
+          "name": "Format text columns",
+          "command": "column -t \"{file}\"",
+          "description": "Display aligned whitespace-separated columns.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Format CSV columns",
+          "command": "column -t -s , \"{file}\"",
+          "description": "Display aligned comma-separated columns.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Files - Dos2Unix Information",
+      "commands": [
+        {
+          "name": "Line ending information",
+          "command": "dos2unix -i \"{file}\"",
+          "description": "Inspect line endings without converting the file.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Files - Expand",
+      "commands": [
+        {
+          "name": "Expand tabs",
+          "command": "expand -t 4 \"{file}\"",
+          "description": "Display text with tabs converted to spaces.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Files - Iconv",
+      "commands": [
+        {
+          "name": "Supported encodings",
+          "command": "iconv -l",
+          "description": "Display supported text encodings.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Convert to UTF-8",
+          "command": "iconv -f \"{source_encoding}\" -t UTF-8 \"{file}\"",
+          "description": "Display converted UTF-8 text.",
+          "working_directory": "",
+          "variables": [
+            "source_encoding",
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Files - REV",
+      "commands": [
+        {
+          "name": "Reverse characters",
+          "command": "rev \"{file}\"",
+          "description": "Reverse characters within each output line.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Files - Sed Preview",
+      "commands": [
+        {
+          "name": "First ten lines",
+          "command": "sed -n \"1,10p\" \"{file}\"",
+          "description": "Display the first ten lines.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Remove blank lines from output",
+          "command": "sed \"/^$/d\" \"{file}\"",
+          "description": "Display text without empty lines, leaving the original unchanged.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Files - TAC",
+      "commands": [
+        {
+          "name": "Reverse line order",
+          "command": "tac \"{file}\"",
+          "description": "Display lines in reverse order.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Files - Unexpand",
+      "commands": [
+        {
+          "name": "Convert spaces to tabs",
+          "command": "unexpand -a -t 4 \"{file}\"",
+          "description": "Display converted text without modifying the source.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Files - Unix2Dos Information",
+      "commands": [
+        {
+          "name": "Line ending information",
+          "command": "unix2dos -i \"{file}\"",
+          "description": "Inspect line endings without converting the file.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - Arj",
+      "commands": [
+        {
+          "name": "Archive inventory",
+          "command": "arj l \"{archive}\"",
+          "description": "Display ARJ archive contents.",
+          "working_directory": "",
+          "variables": [
+            "archive"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Archive integrity",
+          "command": "arj t \"{archive}\"",
+          "description": "Check ARJ archive integrity.",
+          "working_directory": "",
+          "variables": [
+            "archive"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - CPIO Inventory",
+      "commands": [
+        {
+          "name": "Version",
+          "command": "cpio --version",
+          "description": "Display installed archive utility version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Archive contents",
+          "command": "cpio -it -F \"{archive}\"",
+          "description": "List CPIO archive entries.",
+          "working_directory": "",
+          "variables": [
+            "archive"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - CramFS Inspection",
+      "commands": [
+        {
+          "name": "Filesystem check",
+          "command": "fsck.cramfs \"{image}\"",
+          "description": "Check a local CramFS image without extraction.",
+          "working_directory": "",
+          "variables": [
+            "image"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - MuPDF Inspection",
+      "commands": [
+        {
+          "name": "PDF information",
+          "command": "mutool info \"{file}\"",
+          "description": "Inspect PDF document resources.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "PDF trailer",
+          "command": "mutool show \"{file}\" trailer",
+          "description": "Display PDF trailer information.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "PDF pages",
+          "command": "mutool show \"{file}\" pages",
+          "description": "Display PDF page object references.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - OLE Objects",
+      "commands": [
+        {
+          "name": "Version and options",
+          "command": "oleobj --help",
+          "description": "Display supported document inspection options.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - Sleuth Kit Sorter",
+      "commands": [
+        {
+          "name": "Version",
+          "command": "sorter -V",
+          "description": "Display installed version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - SquashFS Inspection",
+      "commands": [
+        {
+          "name": "Filesystem metadata",
+          "command": "unsquashfs -s \"{image}\"",
+          "description": "Inspect SquashFS filesystem metadata.",
+          "working_directory": "",
+          "variables": [
+            "image"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "File inventory",
+          "command": "unsquashfs -l \"{image}\"",
+          "description": "List files without extracting them.",
+          "working_directory": "",
+          "variables": [
+            "image"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - UnRAR",
+      "commands": [
+        {
+          "name": "Archive inventory",
+          "command": "unrar l \"{archive}\"",
+          "description": "Display RAR archive contents.",
+          "working_directory": "",
+          "variables": [
+            "archive"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Archive integrity",
+          "command": "unrar t \"{archive}\"",
+          "description": "Check RAR archive integrity.",
+          "working_directory": "",
+          "variables": [
+            "archive"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Network - Dig Local",
+      "commands": [
+        {
+          "name": "Localhost DNS lookup",
+          "command": "dig localhost A",
+          "description": "Resolve localhost using the configured DNS resolver.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Local resolver response",
+          "command": "dig localhost AAAA",
+          "description": "Inspect the IPv6 localhost DNS response.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Version",
+          "command": "dig -v",
+          "description": "Display installed DNS utility version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Network - Getent Hosts",
+      "commands": [
+        {
+          "name": "Localhost records",
+          "command": "getent hosts localhost",
+          "description": "Inspect local name service records.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "IPv4 localhost records",
+          "command": "getent ahostsv4 localhost",
+          "description": "Inspect IPv4 localhost resolution.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "IPv6 localhost records",
+          "command": "getent ahostsv6 localhost",
+          "description": "Inspect IPv6 localhost resolution.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Network - Host Local",
+      "commands": [
+        {
+          "name": "Localhost lookup",
+          "command": "host localhost",
+          "description": "Inspect localhost name resolution.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Loopback reverse lookup",
+          "command": "host 127.0.0.1",
+          "description": "Inspect loopback reverse DNS resolution.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Network - IP Address Labels",
+      "commands": [
+        {
+          "name": "IPv6 address labels",
+          "command": "ip addrlabel list",
+          "description": "Display local IPv6 address selection labels.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Multicast addresses",
+          "command": "ip maddr show",
+          "description": "Display configured multicast memberships.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Network namespaces",
+          "command": "ip netns list",
+          "description": "Display named local network namespaces.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Network - NMCLI Details",
+      "commands": [
+        {
+          "name": "Device configuration",
+          "command": "nmcli device show \"{interface}\"",
+          "description": "Inspect local network interface configuration.",
+          "working_directory": "",
+          "variables": [
+            "interface"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Wireless radio status",
+          "command": "nmcli radio all",
+          "description": "Display wireless radio state.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Network permissions",
+          "command": "nmcli general permissions",
+          "description": "Display NetworkManager permissions.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Network - NSLookup Local",
+      "commands": [
+        {
+          "name": "Localhost resolution",
+          "command": "nslookup localhost",
+          "description": "Check localhost name resolution.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Network - SS Extended",
+      "commands": [
+        {
+          "name": "TCP socket details",
+          "command": "ss -tni",
+          "description": "Display local TCP connection statistics.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "UDP socket details",
+          "command": "ss -uan",
+          "description": "Display local UDP sockets.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Socket memory",
+          "command": "ss -tmn",
+          "description": "Display TCP socket memory information.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Performance - Slabtop",
+      "commands": [
+        {
+          "name": "Kernel memory snapshot",
+          "command": "slabtop -o",
+          "description": "Display kernel slab memory statistics.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#65552f",
+            "icon": "None"
+          }
+        }
+      ]
+    }
+  ]
+}

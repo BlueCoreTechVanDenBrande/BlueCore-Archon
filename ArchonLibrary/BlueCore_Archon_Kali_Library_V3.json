@@ -1,0 +1,2064 @@
+{
+  "format": "bluecore-archon",
+  "schema_version": 1,
+  "application_version": "1.0.0",
+  "exported_at": "2026-12-16T07:06:19.599931+01:00",
+  "scope": "all_profiles",
+  "profile_count": 66,
+  "command_count": 130,
+  "profiles": [
+    {
+      "name": "Cryptography - Base32",
+      "commands": [
+        {
+          "name": "Encode local file",
+          "command": "base32 \"{file}\"",
+          "description": "Display Base32 encoded file content.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Decode local file",
+          "command": "base32 -d \"{file}\"",
+          "description": "Decode Base32 content to standard output.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cryptography - Base64",
+      "commands": [
+        {
+          "name": "Encode local file",
+          "command": "base64 \"{file}\"",
+          "description": "Display Base64 encoded file content.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Decode local file",
+          "command": "base64 -d \"{file}\"",
+          "description": "Decode Base64 content to standard output.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cryptography - Cksum",
+      "commands": [
+        {
+          "name": "File checksum",
+          "command": "cksum \"{file}\"",
+          "description": "Calculate a CRC checksum.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cryptography - GPG",
+      "commands": [
+        {
+          "name": "Public key inventory",
+          "command": "gpg --list-keys",
+          "description": "Display available public keys.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Public key fingerprints",
+          "command": "gpg --fingerprint",
+          "description": "Display public key fingerprints.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Inspect public key file",
+          "command": "gpg --show-keys \"{key_file}\"",
+          "description": "Inspect a key file without importing it.",
+          "working_directory": "",
+          "variables": [
+            "key_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Verify signature",
+          "command": "gpg --verify \"{signature_file}\" \"{data_file}\"",
+          "description": "Verify a detached digital signature.",
+          "working_directory": "",
+          "variables": [
+            "signature_file",
+            "data_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cryptography - SHA-224",
+      "commands": [
+        {
+          "name": "Calculate checksum",
+          "command": "sha224sum \"{file}\"",
+          "description": "Calculate SHA-224 checksum.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Verify manifest",
+          "command": "sha224sum -c \"{manifest}\"",
+          "description": "Verify an existing checksum manifest.",
+          "working_directory": "",
+          "variables": [
+            "manifest"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cryptography - SHA-384",
+      "commands": [
+        {
+          "name": "Calculate checksum",
+          "command": "sha384sum \"{file}\"",
+          "description": "Calculate SHA-384 checksum.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Verify manifest",
+          "command": "sha384sum -c \"{manifest}\"",
+          "description": "Verify an existing checksum manifest.",
+          "working_directory": "",
+          "variables": [
+            "manifest"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Defensive - AppArmor Enabled",
+      "commands": [
+        {
+          "name": "Check AppArmor",
+          "command": "aa-enabled",
+          "description": "Check whether AppArmor is enabled.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Defensive - SSH Key Information",
+      "commands": [
+        {
+          "name": "Public key fingerprint",
+          "command": "ssh-keygen -lf \"{public_key_file}\"",
+          "description": "Display a public key fingerprint.",
+          "working_directory": "",
+          "variables": [
+            "public_key_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Certificate information",
+          "command": "ssh-keygen -Lf \"{certificate_file}\"",
+          "description": "Inspect an SSH certificate.",
+          "working_directory": "",
+          "variables": [
+            "certificate_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Defensive - YARA",
+      "commands": [
+        {
+          "name": "Inspect local sample",
+          "command": "yara \"{rules_file}\" \"{sample_file}\"",
+          "description": "Match a local sample against existing detection rules.",
+          "working_directory": "",
+          "variables": [
+            "rules_file",
+            "sample_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Inspect sample directory",
+          "command": "yara -r \"{rules_file}\" \"{directory}\"",
+          "description": "Check local samples against existing detection rules.",
+          "working_directory": "",
+          "variables": [
+            "rules_file",
+            "directory"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Version",
+          "command": "yara --version",
+          "description": "Display installed version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - AR",
+      "commands": [
+        {
+          "name": "Archive members",
+          "command": "ar t \"{archive}\"",
+          "description": "Display static library archive members.",
+          "working_directory": "",
+          "variables": [
+            "archive"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Detailed members",
+          "command": "ar tv \"{archive}\"",
+          "description": "Display archive member details.",
+          "working_directory": "",
+          "variables": [
+            "archive"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - Bash Syntax",
+      "commands": [
+        {
+          "name": "Check script syntax",
+          "command": "bash -n \"{script}\"",
+          "description": "Check shell script syntax without executing it.",
+          "working_directory": "",
+          "variables": [
+            "script"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Bash version",
+          "command": "bash --version",
+          "description": "Display Bash version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - Clang",
+      "commands": [
+        {
+          "name": "Compiler version",
+          "command": "clang --version",
+          "description": "Display Clang version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Check source syntax",
+          "command": "clang -fsyntax-only \"{file}\"",
+          "description": "Check local source syntax.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - G++",
+      "commands": [
+        {
+          "name": "Compiler version",
+          "command": "g++ --version",
+          "description": "Display C++ compiler version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Check C++ syntax",
+          "command": "g++ -fsyntax-only \"{file}\"",
+          "description": "Check C++ source syntax.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - GCC",
+      "commands": [
+        {
+          "name": "Compiler version",
+          "command": "gcc --version",
+          "description": "Display compiler version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Check C syntax",
+          "command": "gcc -fsyntax-only \"{file}\"",
+          "description": "Check C source without generating an executable.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Compiler configuration",
+          "command": "gcc -v",
+          "description": "Display compiler configuration.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - Java",
+      "commands": [
+        {
+          "name": "Java version",
+          "command": "java -version",
+          "description": "Display Java runtime version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Runtime settings",
+          "command": "java -XshowSettings:properties -version",
+          "description": "Display Java runtime properties.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - Javap",
+      "commands": [
+        {
+          "name": "Class information",
+          "command": "javap \"{class_file}\"",
+          "description": "Inspect compiled Java class information.",
+          "working_directory": "",
+          "variables": [
+            "class_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Bytecode inspection",
+          "command": "javap -c \"{class_file}\"",
+          "description": "Display Java bytecode.",
+          "working_directory": "",
+          "variables": [
+            "class_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Detailed class metadata",
+          "command": "javap -verbose \"{class_file}\"",
+          "description": "Inspect Java class metadata.",
+          "working_directory": "",
+          "variables": [
+            "class_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - JSON Tool",
+      "commands": [
+        {
+          "name": "Version",
+          "command": "json_pp -V",
+          "description": "Display JSON processor version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - Pkg Config",
+      "commands": [
+        {
+          "name": "Available libraries",
+          "command": "pkg-config --list-all",
+          "description": "Display available development libraries.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Library version",
+          "command": "pkg-config --modversion \"{package}\"",
+          "description": "Display development library version.",
+          "working_directory": "",
+          "variables": [
+            "package"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Compiler flags",
+          "command": "pkg-config --cflags \"{package}\"",
+          "description": "Display library compiler flags.",
+          "working_directory": "",
+          "variables": [
+            "package"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Linker flags",
+          "command": "pkg-config --libs \"{package}\"",
+          "description": "Display library linker flags.",
+          "working_directory": "",
+          "variables": [
+            "package"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - XML Lint",
+      "commands": [
+        {
+          "name": "Validate XML",
+          "command": "xmllint --nonet --noout \"{file}\"",
+          "description": "Check XML syntax without network access.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Format XML",
+          "command": "xmllint --nonet --format \"{file}\"",
+          "description": "Display formatted XML.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Files - Bzip2",
+      "commands": [
+        {
+          "name": "Verify compressed file",
+          "command": "bzip2 -t \"{file}\"",
+          "description": "Verify Bzip2 file integrity.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Display decompressed content",
+          "command": "bzip2 -dc \"{file}\"",
+          "description": "Display decompressed content without changing the original.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Files - Cut",
+      "commands": [
+        {
+          "name": "Extract CSV field",
+          "command": "cut -d , -f \"{field_number}\" -- \"{file}\"",
+          "description": "Extract a delimiter-separated field.",
+          "working_directory": "",
+          "variables": [
+            "field_number",
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Extract character range",
+          "command": "cut -c \"{range}\" -- \"{file}\"",
+          "description": "Display a character range from each line.",
+          "working_directory": "",
+          "variables": [
+            "range",
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Files - Fold",
+      "commands": [
+        {
+          "name": "Wrap text",
+          "command": "fold -s -w \"{width}\" -- \"{file}\"",
+          "description": "Display text wrapped to a selected width.",
+          "working_directory": "",
+          "variables": [
+            "width",
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Files - Namei",
+      "commands": [
+        {
+          "name": "Path components",
+          "command": "namei -l \"{path}\"",
+          "description": "Inspect permissions along a filesystem path.",
+          "working_directory": "",
+          "variables": [
+            "path"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Files - NL",
+      "commands": [
+        {
+          "name": "Number text lines",
+          "command": "nl -ba -- \"{file}\"",
+          "description": "Display numbered text lines.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Files - Readlink",
+      "commands": [
+        {
+          "name": "Symbolic link target",
+          "command": "readlink -- \"{path}\"",
+          "description": "Display symbolic link target.",
+          "working_directory": "",
+          "variables": [
+            "path"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Canonical target",
+          "command": "readlink -f -- \"{path}\"",
+          "description": "Resolve symbolic links.",
+          "working_directory": "",
+          "variables": [
+            "path"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Files - Realpath",
+      "commands": [
+        {
+          "name": "Resolve path",
+          "command": "realpath -- \"{path}\"",
+          "description": "Display canonical filesystem path.",
+          "working_directory": "",
+          "variables": [
+            "path"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Files - Sort",
+      "commands": [
+        {
+          "name": "Sort text",
+          "command": "sort -- \"{file}\"",
+          "description": "Display sorted text.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Unique sorted lines",
+          "command": "sort -u -- \"{file}\"",
+          "description": "Display unique sorted lines.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Numeric sorting",
+          "command": "sort -n -- \"{file}\"",
+          "description": "Display numerically sorted text.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Files - Uniq",
+      "commands": [
+        {
+          "name": "Adjacent unique lines",
+          "command": "uniq -- \"{file}\"",
+          "description": "Remove adjacent duplicate lines from output.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Adjacent line counts",
+          "command": "uniq -c -- \"{file}\"",
+          "description": "Count adjacent repeated lines.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Files - Zcat",
+      "commands": [
+        {
+          "name": "Read compressed log",
+          "command": "zcat -- \"{file}\"",
+          "description": "Display gzip-compressed file content.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hardware - Bluetoothctl",
+      "commands": [
+        {
+          "name": "Bluetooth controllers",
+          "command": "bluetoothctl list",
+          "description": "Display local Bluetooth controllers.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Controller status",
+          "command": "bluetoothctl show",
+          "description": "Inspect local Bluetooth controller status.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hardware - LSMod",
+      "commands": [
+        {
+          "name": "Kernel modules",
+          "command": "lsmod",
+          "description": "Display loaded kernel modules.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hardware - Modinfo",
+      "commands": [
+        {
+          "name": "Module information",
+          "command": "modinfo \"{module}\"",
+          "description": "Inspect kernel module metadata.",
+          "working_directory": "",
+          "variables": [
+            "module"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Module filename",
+          "command": "modinfo -F filename \"{module}\"",
+          "description": "Display module file location.",
+          "working_directory": "",
+          "variables": [
+            "module"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Module dependencies",
+          "command": "modinfo -F depends \"{module}\"",
+          "description": "Display module dependencies.",
+          "working_directory": "",
+          "variables": [
+            "module"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hardware - Udevadm",
+      "commands": [
+        {
+          "name": "Device properties",
+          "command": "udevadm info --query=property --name=\"{device}\"",
+          "description": "Inspect local device properties.",
+          "working_directory": "",
+          "variables": [
+            "device"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Device database",
+          "command": "udevadm info --export-db",
+          "description": "Display the local device database.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Version",
+          "command": "udevadm --version",
+          "description": "Display installed version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hardware - XDPYInfo",
+      "commands": [
+        {
+          "name": "Display information",
+          "command": "xdpyinfo",
+          "description": "Display X11 server information.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Display extensions",
+          "command": "xdpyinfo -queryExtensions",
+          "description": "Display supported X11 extensions.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - LZ4",
+      "commands": [
+        {
+          "name": "Verify compressed file",
+          "command": "lz4 -t \"{file}\"",
+          "description": "Check LZ4 compressed file integrity.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Compressed file information",
+          "command": "lz4 -l \"{file}\"",
+          "description": "Display compressed file metadata.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - OLEDir",
+      "commands": [
+        {
+          "name": "OLE directory entries",
+          "command": "oledir \"{file}\"",
+          "description": "Inspect OLE document directory structure.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - OLEID",
+      "commands": [
+        {
+          "name": "Document indicators",
+          "command": "oleid \"{file}\"",
+          "description": "Inspect indicators in an Office document.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - OLEMeta",
+      "commands": [
+        {
+          "name": "Office metadata",
+          "command": "olemeta \"{file}\"",
+          "description": "Inspect OLE document metadata.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - OLEVBA",
+      "commands": [
+        {
+          "name": "Macro analysis",
+          "command": "olevba -a \"{file}\"",
+          "description": "Analyze embedded Office macros without executing them.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - PDFToText",
+      "commands": [
+        {
+          "name": "Display document text",
+          "command": "pdftotext \"{file}\" -",
+          "description": "Display extracted PDF text.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Preserve document layout",
+          "command": "pdftotext -layout \"{file}\" -",
+          "description": "Display PDF text with approximate layout.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - Sleuth Kit BLKCat",
+      "commands": [
+        {
+          "name": "Block hexadecimal content",
+          "command": "blkcat -h \"{filesystem_image}\" \"{block}\"",
+          "description": "Inspect local image block content.",
+          "working_directory": "",
+          "variables": [
+            "filesystem_image",
+            "block"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - Sleuth Kit BLKStat",
+      "commands": [
+        {
+          "name": "Block information",
+          "command": "blkstat \"{filesystem_image}\" \"{block}\"",
+          "description": "Inspect filesystem block metadata.",
+          "working_directory": "",
+          "variables": [
+            "filesystem_image",
+            "block"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - Sleuth Kit FFInd",
+      "commands": [
+        {
+          "name": "Find inode filename",
+          "command": "ffind \"{filesystem_image}\" \"{inode}\"",
+          "description": "Identify filenames associated with an inode.",
+          "working_directory": "",
+          "variables": [
+            "filesystem_image",
+            "inode"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - SQLite",
+      "commands": [
+        {
+          "name": "Database tables",
+          "command": "sqlite3 -readonly \"{database}\" \".tables\"",
+          "description": "Display tables in a local database.",
+          "working_directory": "",
+          "variables": [
+            "database"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Database schema",
+          "command": "sqlite3 -readonly \"{database}\" \".schema\"",
+          "description": "Inspect local database structure.",
+          "working_directory": "",
+          "variables": [
+            "database"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Integrity check",
+          "command": "sqlite3 -readonly \"{database}\" \"PRAGMA integrity_check;\"",
+          "description": "Verify database consistency.",
+          "working_directory": "",
+          "variables": [
+            "database"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Database information",
+          "command": "sqlite3 -readonly \"{database}\" \".dbinfo\"",
+          "description": "Display local database metadata.",
+          "working_directory": "",
+          "variables": [
+            "database"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Network - Hostname",
+      "commands": [
+        {
+          "name": "Local hostname",
+          "command": "hostname",
+          "description": "Display local hostname.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Local addresses",
+          "command": "hostname -I",
+          "description": "Display assigned local IP addresses.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Network - IFConfig",
+      "commands": [
+        {
+          "name": "Interface inventory",
+          "command": "ifconfig -a",
+          "description": "Display local network interfaces.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Interface information",
+          "command": "ifconfig \"{interface}\"",
+          "description": "Inspect a local interface.",
+          "working_directory": "",
+          "variables": [
+            "interface"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Network - IP Monitor",
+      "commands": [
+        {
+          "name": "Monitor interface changes",
+          "command": "ip monitor link",
+          "description": "Monitor local interface changes until stopped.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Monitor address changes",
+          "command": "ip monitor address",
+          "description": "Monitor local address changes until stopped.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Monitor routing changes",
+          "command": "ip monitor route",
+          "description": "Monitor local routing changes until stopped.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Network - IWConfig",
+      "commands": [
+        {
+          "name": "Wireless configuration",
+          "command": "iwconfig",
+          "description": "Display local wireless configuration.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Interface details",
+          "command": "iwconfig \"{interface}\"",
+          "description": "Inspect wireless interface properties.",
+          "working_directory": "",
+          "variables": [
+            "interface"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Network - Route",
+      "commands": [
+        {
+          "name": "IPv4 routing table",
+          "command": "route -n",
+          "description": "Display local IPv4 routes.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "IPv6 routing table",
+          "command": "route -A inet6 -n",
+          "description": "Display local IPv6 routes.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Recovery - EXT Consistency",
+      "commands": [
+        {
+          "name": "Read-only image check",
+          "command": "e2fsck -fn \"{filesystem_image}\"",
+          "description": "Check an unmounted EXT image without repairs.",
+          "working_directory": "",
+          "variables": [
+            "filesystem_image"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#805b35",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Recovery - FAT Consistency",
+      "commands": [
+        {
+          "name": "Read-only FAT check",
+          "command": "fsck.fat -n \"{filesystem_image}\"",
+          "description": "Check an unmounted FAT image without repairs.",
+          "working_directory": "",
+          "variables": [
+            "filesystem_image"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#805b35",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Recovery - Parted",
+      "commands": [
+        {
+          "name": "Partition inventory",
+          "command": "parted -l",
+          "description": "Display available partition layouts.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#805b35",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Recovery - SFDisk",
+      "commands": [
+        {
+          "name": "Partition inventory",
+          "command": "sfdisk --list",
+          "description": "Display partition information.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#805b35",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Image partition table",
+          "command": "sfdisk --dump \"{disk_image}\"",
+          "description": "Display a disk image partition table.",
+          "working_directory": "",
+          "variables": [
+            "disk_image"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#805b35",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Recovery - Wipefs Inspection",
+      "commands": [
+        {
+          "name": "Inspect filesystem signatures",
+          "command": "wipefs --no-act \"{device}\"",
+          "description": "Display signatures without erasing them.",
+          "working_directory": "",
+          "variables": [
+            "device"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#805b35",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - APT Mark",
+      "commands": [
+        {
+          "name": "Manual packages",
+          "command": "apt-mark showmanual",
+          "description": "Display manually installed packages.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Automatic packages",
+          "command": "apt-mark showauto",
+          "description": "Display automatically installed packages.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Held packages",
+          "command": "apt-mark showhold",
+          "description": "Display packages held at their current versions.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - Dmesg",
+      "commands": [
+        {
+          "name": "Kernel messages",
+          "command": "dmesg --color=never",
+          "description": "Display kernel messages when permitted.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Kernel warnings",
+          "command": "dmesg --level=warn,err,crit,alert,emerg --color=never",
+          "description": "Display kernel warnings and errors.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - Dpkg Query",
+      "commands": [
+        {
+          "name": "Package inventory",
+          "command": "dpkg-query -W",
+          "description": "Display installed packages and versions.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Package details",
+          "command": "dpkg-query -s \"{package}\"",
+          "description": "Inspect package status.",
+          "working_directory": "",
+          "variables": [
+            "package"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Package ownership",
+          "command": "dpkg-query -S \"{file}\"",
+          "description": "Identify the package owning a file.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - Getconf",
+      "commands": [
+        {
+          "name": "System configuration",
+          "command": "getconf -a",
+          "description": "Display system configuration limits.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Page size",
+          "command": "getconf PAGESIZE",
+          "description": "Display memory page size.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Word size",
+          "command": "getconf LONG_BIT",
+          "description": "Display system word size.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - Groups",
+      "commands": [
+        {
+          "name": "Current groups",
+          "command": "groups",
+          "description": "Display current group memberships.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Account groups",
+          "command": "groups \"{username}\"",
+          "description": "Display group memberships for an account.",
+          "working_directory": "",
+          "variables": [
+            "username"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - ID",
+      "commands": [
+        {
+          "name": "Current identity",
+          "command": "id",
+          "description": "Display current user and group identifiers.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "User identity",
+          "command": "id \"{username}\"",
+          "description": "Display identifiers for a specified account.",
+          "working_directory": "",
+          "variables": [
+            "username"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Group names",
+          "command": "id -Gn",
+          "description": "Display current group memberships.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - Locale",
+      "commands": [
+        {
+          "name": "Current locale",
+          "command": "locale",
+          "description": "Display current language configuration.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Installed locales",
+          "command": "locale -a",
+          "description": "Display installed locales.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - Nproc",
+      "commands": [
+        {
+          "name": "Available processors",
+          "command": "nproc",
+          "description": "Count available logical processors.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Installed processors",
+          "command": "nproc --all",
+          "description": "Count installed logical processors.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - Pgrep",
+      "commands": [
+        {
+          "name": "Find process",
+          "command": "pgrep -a -- \"{process_name}\"",
+          "description": "Find matching local processes.",
+          "working_directory": "",
+          "variables": [
+            "process_name"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Count processes",
+          "command": "pgrep -c -- \"{process_name}\"",
+          "description": "Count matching local processes.",
+          "working_directory": "",
+          "variables": [
+            "process_name"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - Printenv",
+      "commands": [
+        {
+          "name": "Home directory",
+          "command": "printenv HOME",
+          "description": "Display the configured home directory.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Desktop environment",
+          "command": "printenv XDG_CURRENT_DESKTOP",
+          "description": "Display desktop environment.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Executable search path",
+          "command": "printenv PATH",
+          "description": "Display executable search directories.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - Update Alternatives",
+      "commands": [
+        {
+          "name": "Available alternatives",
+          "command": "update-alternatives --get-selections",
+          "description": "Display configured executable alternatives.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Alternative details",
+          "command": "update-alternatives --display \"{name}\"",
+          "description": "Inspect an alternative configuration.",
+          "working_directory": "",
+          "variables": [
+            "name"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - W",
+      "commands": [
+        {
+          "name": "Active sessions",
+          "command": "w",
+          "description": "Display active users and session activity.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Short session listing",
+          "command": "w -s",
+          "description": "Display compact session information.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    }
+  ]
+}

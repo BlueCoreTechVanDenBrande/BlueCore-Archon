@@ -1,0 +1,1477 @@
+{
+  "format": "bluecore-archon",
+  "schema_version": 1,
+  "application_version": "1.0.0",
+  "exported_at": "2026-12-16T07:09:51.160164+01:00",
+  "scope": "all_profiles",
+  "profile_count": 46,
+  "command_count": 97,
+  "profiles": [
+    {
+      "name": "Applications - GParted",
+      "commands": [
+        {
+          "name": "Launch GParted",
+          "command": "gparted",
+          "description": "Open the graphical partition manager.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Applications - Mousepad",
+      "commands": [
+        {
+          "name": "Launch text editor",
+          "command": "mousepad",
+          "description": "Open the text editor.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Open text file",
+          "command": "mousepad \"{file}\"",
+          "description": "Open a local text file.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Applications - QTerminal",
+      "commands": [
+        {
+          "name": "Open terminal",
+          "command": "qterminal",
+          "description": "Open a native terminal.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Open terminal in directory",
+          "command": "qterminal --workdir \"{directory}\"",
+          "description": "Open a native terminal in a selected directory.",
+          "working_directory": "",
+          "variables": [
+            "directory"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Applications - SQLite Browser",
+      "commands": [
+        {
+          "name": "Launch database browser",
+          "command": "sqlitebrowser",
+          "description": "Open the SQLite database browser.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Open database",
+          "command": "sqlitebrowser \"{database}\"",
+          "description": "Open a local SQLite database.",
+          "working_directory": "",
+          "variables": [
+            "database"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Applications - Thunar",
+      "commands": [
+        {
+          "name": "Launch file manager",
+          "command": "thunar",
+          "description": "Open the graphical file manager.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Open directory",
+          "command": "thunar \"{directory}\"",
+          "description": "Open a local directory.",
+          "working_directory": "",
+          "variables": [
+            "directory"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Applications - Xfce Power Manager",
+      "commands": [
+        {
+          "name": "Open power settings",
+          "command": "xfce4-power-manager-settings",
+          "description": "Open desktop power configuration.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Applications - Xfce Settings",
+      "commands": [
+        {
+          "name": "Open desktop settings",
+          "command": "xfce4-settings-manager",
+          "description": "Open the Xfce settings manager.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Applications - Xfce Task Manager",
+      "commands": [
+        {
+          "name": "Launch task manager",
+          "command": "xfce4-taskmanager",
+          "description": "Open graphical process monitoring.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Containers - Docker",
+      "commands": [
+        {
+          "name": "Running containers",
+          "command": "docker ps",
+          "description": "Display running local containers.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#245b80",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "All containers",
+          "command": "docker ps -a",
+          "description": "Display local container inventory.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#245b80",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Local images",
+          "command": "docker images",
+          "description": "Display installed container images.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#245b80",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Storage usage",
+          "command": "docker system df",
+          "description": "Display Docker storage consumption.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#245b80",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Container statistics",
+          "command": "docker stats --no-stream",
+          "description": "Display container resource usage.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#245b80",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Container logs",
+          "command": "docker logs --tail 100 \"{container}\"",
+          "description": "Display recent logs from a local container.",
+          "working_directory": "",
+          "variables": [
+            "container"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#245b80",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Network inventory",
+          "command": "docker network ls",
+          "description": "Display local Docker networks.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#245b80",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Volume inventory",
+          "command": "docker volume ls",
+          "description": "Display local Docker volumes.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#245b80",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Containers - Syft",
+      "commands": [
+        {
+          "name": "Directory SBOM",
+          "command": "syft \"dir:{directory}\"",
+          "description": "Generate a local software inventory.",
+          "working_directory": "",
+          "variables": [
+            "directory"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "JSON SBOM",
+          "command": "syft \"dir:{directory}\" -o json",
+          "description": "Display software inventory as JSON.",
+          "working_directory": "",
+          "variables": [
+            "directory"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "CycloneDX SBOM",
+          "command": "syft \"dir:{directory}\" -o cyclonedx-json",
+          "description": "Display a CycloneDX software inventory.",
+          "working_directory": "",
+          "variables": [
+            "directory"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Containers - Trivy",
+      "commands": [
+        {
+          "name": "Local project audit",
+          "command": "trivy filesystem --scanners vuln \"{directory}\"",
+          "description": "Review local software dependencies.",
+          "working_directory": "",
+          "variables": [
+            "directory"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Configuration audit",
+          "command": "trivy config \"{directory}\"",
+          "description": "Review local configuration files.",
+          "working_directory": "",
+          "variables": [
+            "directory"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Version",
+          "command": "trivy --version",
+          "description": "Display installed version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Defensive - Apache Configuration",
+      "commands": [
+        {
+          "name": "Validate configuration",
+          "command": "apache2ctl configtest",
+          "description": "Check local Apache configuration.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Loaded modules",
+          "command": "apache2ctl -M",
+          "description": "Display configured Apache modules.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Virtual host configuration",
+          "command": "apache2ctl -S",
+          "description": "Display local virtual host configuration.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Defensive - Chkrootkit",
+      "commands": [
+        {
+          "name": "Local system check",
+          "command": "chkrootkit",
+          "description": "Check local system indicators.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Available checks",
+          "command": "chkrootkit -l",
+          "description": "Display supported checks.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Defensive - Nginx Configuration",
+      "commands": [
+        {
+          "name": "Validate configuration",
+          "command": "nginx -t",
+          "description": "Check local Nginx configuration.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Build information",
+          "command": "nginx -V",
+          "description": "Display installed build information.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Defensive - RKHunter",
+      "commands": [
+        {
+          "name": "Local security check",
+          "command": "rkhunter --check --skip-keypress",
+          "description": "Check local system security indicators.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Configuration check",
+          "command": "rkhunter --config-check",
+          "description": "Validate local configuration.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Version",
+          "command": "rkhunter --version",
+          "description": "Display installed version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Defensive - SSH Configuration",
+      "commands": [
+        {
+          "name": "Validate configuration",
+          "command": "sshd -t",
+          "description": "Check local SSH server configuration.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Effective configuration",
+          "command": "sshd -T",
+          "description": "Display effective local SSH configuration.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - Gem",
+      "commands": [
+        {
+          "name": "Installed gems",
+          "command": "gem list --local",
+          "description": "Display locally installed Ruby gems.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Version",
+          "command": "gem --version",
+          "description": "Display installed version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - Go",
+      "commands": [
+        {
+          "name": "Version",
+          "command": "go version",
+          "description": "Display Go version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Compiler platform",
+          "command": "go env GOOS GOARCH",
+          "description": "Display configured compilation platform.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Binary build information",
+          "command": "go version -m \"{binary}\"",
+          "description": "Inspect Go executable build metadata.",
+          "working_directory": "",
+          "variables": [
+            "binary"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - Make",
+      "commands": [
+        {
+          "name": "Version",
+          "command": "make --version",
+          "description": "Display installed version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - NodeJS",
+      "commands": [
+        {
+          "name": "Runtime version",
+          "command": "node --version",
+          "description": "Display NodeJS version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Check script syntax",
+          "command": "node --check \"{file}\"",
+          "description": "Validate JavaScript syntax without running the script.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - Perl",
+      "commands": [
+        {
+          "name": "Runtime version",
+          "command": "perl -v",
+          "description": "Display Perl runtime version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Build configuration",
+          "command": "perl -V",
+          "description": "Display Perl build configuration.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - PHP",
+      "commands": [
+        {
+          "name": "Runtime version",
+          "command": "php -v",
+          "description": "Display PHP version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Check syntax",
+          "command": "php -l \"{file}\"",
+          "description": "Check PHP source syntax.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Loaded modules",
+          "command": "php -m",
+          "description": "Display loaded PHP modules.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - Ruby",
+      "commands": [
+        {
+          "name": "Runtime version",
+          "command": "ruby --version",
+          "description": "Display Ruby version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Check syntax",
+          "command": "ruby -c \"{file}\"",
+          "description": "Check Ruby source syntax.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - AFFInfo",
+      "commands": [
+        {
+          "name": "Image information",
+          "command": "affinfo \"{disk_image}\"",
+          "description": "Inspect AFF evidence image metadata.",
+          "working_directory": "",
+          "variables": [
+            "disk_image"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - AFFVerify",
+      "commands": [
+        {
+          "name": "Verify evidence",
+          "command": "affverify \"{disk_image}\"",
+          "description": "Verify AFF evidence integrity.",
+          "working_directory": "",
+          "variables": [
+            "disk_image"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - JPEG EXIF",
+      "commands": [
+        {
+          "name": "Read EXIF metadata",
+          "command": "exif \"{image}\"",
+          "description": "Display image EXIF metadata.",
+          "working_directory": "",
+          "variables": [
+            "image"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "List EXIF tags",
+          "command": "exif --list-tags",
+          "description": "Display supported EXIF tags.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - PST Listing",
+      "commands": [
+        {
+          "name": "Inspect PST archive",
+          "command": "lspst \"{pst_file}\"",
+          "description": "Display contents of a local PST archive.",
+          "working_directory": "",
+          "variables": [
+            "pst_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - Read PST",
+      "commands": [
+        {
+          "name": "Version",
+          "command": "readpst -V",
+          "description": "Display installed version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - Sleuth Kit HFind",
+      "commands": [
+        {
+          "name": "Version",
+          "command": "hfind -V",
+          "description": "Display installed version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Hash database lookup",
+          "command": "hfind \"{hash_database}\" \"{hash_value}\"",
+          "description": "Look up a checksum in an existing local hash database.",
+          "working_directory": "",
+          "variables": [
+            "hash_database",
+            "hash_value"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Media - FLAC",
+      "commands": [
+        {
+          "name": "Verify FLAC file",
+          "command": "flac -t \"{audio_file}\"",
+          "description": "Check FLAC audio integrity.",
+          "working_directory": "",
+          "variables": [
+            "audio_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#75475f",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Version",
+          "command": "flac --version",
+          "description": "Display installed version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#75475f",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Media - ImageMagick Identify",
+      "commands": [
+        {
+          "name": "Image properties",
+          "command": "identify \"{image}\"",
+          "description": "Display image properties.",
+          "working_directory": "",
+          "variables": [
+            "image"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#75475f",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Detailed image information",
+          "command": "identify -verbose \"{image}\"",
+          "description": "Display detailed image metadata.",
+          "working_directory": "",
+          "variables": [
+            "image"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#75475f",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Media - MetaFLAC",
+      "commands": [
+        {
+          "name": "Audio metadata",
+          "command": "metaflac --list \"{audio_file}\"",
+          "description": "Display FLAC metadata.",
+          "working_directory": "",
+          "variables": [
+            "audio_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#75475f",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Sample rate",
+          "command": "metaflac --show-sample-rate \"{audio_file}\"",
+          "description": "Display audio sample rate.",
+          "working_directory": "",
+          "variables": [
+            "audio_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#75475f",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Media - SoXI",
+      "commands": [
+        {
+          "name": "Audio information",
+          "command": "soxi \"{audio_file}\"",
+          "description": "Display audio properties.",
+          "working_directory": "",
+          "variables": [
+            "audio_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#75475f",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Audio duration",
+          "command": "soxi -D \"{audio_file}\"",
+          "description": "Display audio duration.",
+          "working_directory": "",
+          "variables": [
+            "audio_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#75475f",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Sample rate",
+          "command": "soxi -r \"{audio_file}\"",
+          "description": "Display audio sample rate.",
+          "working_directory": "",
+          "variables": [
+            "audio_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#75475f",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Recovery - LVM Logical Volumes",
+      "commands": [
+        {
+          "name": "Logical volumes",
+          "command": "lvs",
+          "description": "Display LVM logical volumes.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#805b35",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "All logical volumes",
+          "command": "lvs -a",
+          "description": "Display all logical volumes.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#805b35",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Recovery - LVM Physical Volumes",
+      "commands": [
+        {
+          "name": "Physical volumes",
+          "command": "pvs",
+          "description": "Display LVM physical volumes.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#805b35",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Detailed physical volumes",
+          "command": "pvs -v",
+          "description": "Display detailed physical volume information.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#805b35",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Recovery - LVM Volume Groups",
+      "commands": [
+        {
+          "name": "Volume groups",
+          "command": "vgs",
+          "description": "Display LVM volume groups.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#805b35",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Recovery - NTFSInfo",
+      "commands": [
+        {
+          "name": "NTFS volume information",
+          "command": "ntfsinfo -m \"{filesystem_image}\"",
+          "description": "Inspect NTFS volume metadata.",
+          "working_directory": "",
+          "variables": [
+            "filesystem_image"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#805b35",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Recovery - NTFSLS",
+      "commands": [
+        {
+          "name": "NTFS root directory",
+          "command": "ntfsls \"{filesystem_image}\"",
+          "description": "Display files in an NTFS image.",
+          "working_directory": "",
+          "variables": [
+            "filesystem_image"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#805b35",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Detailed directory listing",
+          "command": "ntfsls -l \"{filesystem_image}\"",
+          "description": "Display detailed NTFS directory entries.",
+          "working_directory": "",
+          "variables": [
+            "filesystem_image"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#805b35",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Recovery - QEMU Image",
+      "commands": [
+        {
+          "name": "Image information",
+          "command": "qemu-img info \"{disk_image}\"",
+          "description": "Display virtual disk image metadata.",
+          "working_directory": "",
+          "variables": [
+            "disk_image"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#805b35",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Image consistency",
+          "command": "qemu-img check \"{disk_image}\"",
+          "description": "Check supported virtual disk images without repairs.",
+          "working_directory": "",
+          "variables": [
+            "disk_image"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#805b35",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Compare images",
+          "command": "qemu-img compare \"{first_image}\" \"{second_image}\"",
+          "description": "Compare virtual disk image contents.",
+          "working_directory": "",
+          "variables": [
+            "first_image",
+            "second_image"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#805b35",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - Fuser",
+      "commands": [
+        {
+          "name": "File usage",
+          "command": "fuser -v \"{file}\"",
+          "description": "Identify processes using a local file.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Filesystem usage",
+          "command": "fuser -vm \"{mountpoint}\"",
+          "description": "Inspect processes using a filesystem.",
+          "working_directory": "",
+          "variables": [
+            "mountpoint"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - LSLocks",
+      "commands": [
+        {
+          "name": "File locks",
+          "command": "lslocks",
+          "description": "Display current local file locks.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - LSLogins",
+      "commands": [
+        {
+          "name": "Account inventory",
+          "command": "lslogins",
+          "description": "Display local account information.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "User accounts",
+          "command": "lslogins -u",
+          "description": "Display regular user accounts.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "System accounts",
+          "command": "lslogins -s",
+          "description": "Display system accounts.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - LSNS",
+      "commands": [
+        {
+          "name": "Namespace inventory",
+          "command": "lsns",
+          "description": "Display local Linux namespaces.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Network namespaces",
+          "command": "lsns -t net",
+          "description": "Display network namespace inventory.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Mount namespaces",
+          "command": "lsns -t mnt",
+          "description": "Display mount namespace inventory.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - PS Tree",
+      "commands": [
+        {
+          "name": "Process tree",
+          "command": "pstree",
+          "description": "Display local process hierarchy.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Process identifiers",
+          "command": "pstree -p",
+          "description": "Display process tree with identifiers.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "User transitions",
+          "command": "pstree -u",
+          "description": "Display process tree with user transitions.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - Swapon",
+      "commands": [
+        {
+          "name": "Swap inventory",
+          "command": "swapon --show",
+          "description": "Display active swap devices.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - Sysctl",
+      "commands": [
+        {
+          "name": "Kernel settings",
+          "command": "sysctl -a",
+          "description": "Display available kernel settings.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "IP forwarding status",
+          "command": "sysctl net.ipv4.ip_forward",
+          "description": "Inspect IPv4 forwarding configuration.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Kernel release",
+          "command": "sysctl kernel.osrelease",
+          "description": "Display kernel release.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    }
+  ]
+}

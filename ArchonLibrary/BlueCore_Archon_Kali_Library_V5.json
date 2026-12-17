@@ -1,0 +1,1712 @@
+{
+  "format": "bluecore-archon",
+  "schema_version": 1,
+  "application_version": "1.0.0",
+  "exported_at": "2026-12-16T07:16:16.277245+01:00",
+  "scope": "all_profiles",
+  "profile_count": 54,
+  "command_count": 110,
+  "profiles": [
+    {
+      "name": "Applications - Atril",
+      "commands": [
+        {
+          "name": "Open PDF",
+          "command": "atril \"{file}\"",
+          "description": "Open a local document.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Applications - Autopsy",
+      "commands": [
+        {
+          "name": "Launch Autopsy",
+          "command": "autopsy",
+          "description": "Start the local forensic analysis interface.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Applications - Bluetooth Manager",
+      "commands": [
+        {
+          "name": "Open Bluetooth manager",
+          "command": "blueman-manager",
+          "description": "Open graphical Bluetooth management.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Applications - Cutter",
+      "commands": [
+        {
+          "name": "Launch Cutter",
+          "command": "cutter",
+          "description": "Open the graphical binary analysis environment.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Open binary",
+          "command": "cutter \"{binary}\"",
+          "description": "Open a local binary for inspection.",
+          "working_directory": "",
+          "variables": [
+            "binary"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Applications - GIMP",
+      "commands": [
+        {
+          "name": "Launch image editor",
+          "command": "gimp",
+          "description": "Open GIMP.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Open image",
+          "command": "gimp \"{image}\"",
+          "description": "Open a local image for editing.",
+          "working_directory": "",
+          "variables": [
+            "image"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Applications - Network Connections",
+      "commands": [
+        {
+          "name": "Open network connections",
+          "command": "nm-connection-editor",
+          "description": "Open NetworkManager connection settings.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Applications - PulseAudio Control",
+      "commands": [
+        {
+          "name": "Open audio settings",
+          "command": "pavucontrol",
+          "description": "Open graphical audio controls.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Applications - Ristretto",
+      "commands": [
+        {
+          "name": "Open image",
+          "command": "ristretto \"{image}\"",
+          "description": "Open a local image.",
+          "working_directory": "",
+          "variables": [
+            "image"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#534978",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Backup - GPG Encryption",
+      "commands": [
+        {
+          "name": "Encrypt backup file",
+          "command": "gpg --symmetric --cipher-algo AES256 --output \"{new_encrypted_file}\" \"{file}\"",
+          "description": "Encrypt a local backup using a passphrase.",
+          "working_directory": "",
+          "variables": [
+            "new_encrypted_file",
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Decrypt backup file",
+          "command": "gpg --output \"{new_output_file}\" --decrypt \"{encrypted_file}\"",
+          "description": "Decrypt a local backup into a selected output file.",
+          "working_directory": "",
+          "variables": [
+            "new_output_file",
+            "encrypted_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Backup - Rsync",
+      "commands": [
+        {
+          "name": "Preview directory backup",
+          "command": "rsync -avn -- \"{source_directory}/\" \"{destination_directory}/\"",
+          "description": "Preview a local directory backup without copying files.",
+          "working_directory": "",
+          "variables": [
+            "source_directory",
+            "destination_directory"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#486b42",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Copy directory",
+          "command": "rsync -av -- \"{source_directory}/\" \"{destination_directory}/\"",
+          "description": "Copy local files to a selected backup directory. Existing matching files may be updated.",
+          "working_directory": "",
+          "variables": [
+            "source_directory",
+            "destination_directory"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#486b42",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Checksum comparison",
+          "command": "rsync -avnc -- \"{source_directory}/\" \"{destination_directory}/\"",
+          "description": "Preview differences using file checksums.",
+          "working_directory": "",
+          "variables": [
+            "source_directory",
+            "destination_directory"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#486b42",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Backup - TAR Creation",
+      "commands": [
+        {
+          "name": "Create gzip archive",
+          "command": "tar -czf \"{new_archive}\" -C \"{parent_directory}\" \"{directory_name}\"",
+          "description": "Create a compressed backup using a new archive filename.",
+          "working_directory": "",
+          "variables": [
+            "new_archive",
+            "parent_directory",
+            "directory_name"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#486b42",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Create XZ archive",
+          "command": "tar -cJf \"{new_archive}\" -C \"{parent_directory}\" \"{directory_name}\"",
+          "description": "Create an XZ-compressed backup using a new filename.",
+          "working_directory": "",
+          "variables": [
+            "new_archive",
+            "parent_directory",
+            "directory_name"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#486b42",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Backup - ZIP Creation",
+      "commands": [
+        {
+          "name": "Create directory archive",
+          "command": "zip -r \"{new_archive}\" \"{directory}\"",
+          "description": "Create a ZIP archive. Use a new archive filename.",
+          "working_directory": "",
+          "variables": [
+            "new_archive",
+            "directory"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#486b42",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Verify archive",
+          "command": "zip -T \"{archive}\"",
+          "description": "Verify ZIP archive integrity.",
+          "working_directory": "",
+          "variables": [
+            "archive"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#486b42",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Defensive - APT Configuration",
+      "commands": [
+        {
+          "name": "APT configuration",
+          "command": "apt-config dump",
+          "description": "Inspect package manager configuration.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Defensive - GPG Verification",
+      "commands": [
+        {
+          "name": "Verify detached signature",
+          "command": "gpgv --keyring \"{keyring}\" \"{signature}\" \"{data_file}\"",
+          "description": "Verify a signature using a specified trusted keyring.",
+          "working_directory": "",
+          "variables": [
+            "keyring",
+            "signature",
+            "data_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Version",
+          "command": "gpgv --version",
+          "description": "Display installed version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Defensive - SSH Agent",
+      "commands": [
+        {
+          "name": "Agent fingerprints",
+          "command": "ssh-add -l",
+          "description": "Display fingerprints of identities loaded in the local SSH agent.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Defensive - Systemd Delta",
+      "commands": [
+        {
+          "name": "Configuration overrides",
+          "command": "systemd-delta --no-pager",
+          "description": "Review local systemd configuration overrides.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - Git Statistics",
+      "commands": [
+        {
+          "name": "Repository contributors",
+          "command": "git -C \"{repository}\" shortlog -sn HEAD",
+          "description": "Display commit counts by contributor.",
+          "working_directory": "",
+          "variables": [
+            "repository"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Tracked files",
+          "command": "git -C \"{repository}\" ls-files",
+          "description": "Display tracked repository files.",
+          "working_directory": "",
+          "variables": [
+            "repository"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Repository integrity",
+          "command": "git -C \"{repository}\" fsck --full",
+          "description": "Check local Git object integrity.",
+          "working_directory": "",
+          "variables": [
+            "repository"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Repository size",
+          "command": "git -C \"{repository}\" count-objects -vH",
+          "description": "Display repository storage statistics.",
+          "working_directory": "",
+          "variables": [
+            "repository"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Recent file changes",
+          "command": "git -C \"{repository}\" log --stat -5",
+          "description": "Display recent commit file statistics.",
+          "working_directory": "",
+          "variables": [
+            "repository"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - Pip",
+      "commands": [
+        {
+          "name": "Installed packages",
+          "command": "pip3 list",
+          "description": "Display installed Python distributions.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Dependency consistency",
+          "command": "pip3 check",
+          "description": "Check installed dependency consistency.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Package details",
+          "command": "pip3 show \"{package}\"",
+          "description": "Display installed Python package metadata.",
+          "working_directory": "",
+          "variables": [
+            "package"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Requirements inventory",
+          "command": "pip3 freeze",
+          "description": "Display installed Python package versions.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - Pipx",
+      "commands": [
+        {
+          "name": "Installed applications",
+          "command": "pipx list",
+          "description": "Display isolated Python applications.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Environment information",
+          "command": "pipx environment",
+          "description": "Display Pipx environment configuration.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - Python Venv",
+      "commands": [
+        {
+          "name": "Virtual environment help",
+          "command": "python3 -m venv --help",
+          "description": "Display virtual environment options.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Create virtual environment",
+          "command": "python3 -m venv \"{new_environment}\"",
+          "description": "Create a Python virtual environment in a new directory.",
+          "working_directory": "",
+          "variables": [
+            "new_environment"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hardware - Inxi",
+      "commands": [
+        {
+          "name": "System overview",
+          "command": "inxi -F",
+          "description": "Display system and hardware overview.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Graphics information",
+          "command": "inxi -G",
+          "description": "Display graphics hardware information.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Network hardware",
+          "command": "inxi -N",
+          "description": "Display network hardware information.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Storage information",
+          "command": "inxi -D",
+          "description": "Display storage hardware information.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Battery information",
+          "command": "inxi -B",
+          "description": "Display reported battery information.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hardware - LSTopology",
+      "commands": [
+        {
+          "name": "Hardware topology",
+          "command": "lstopo --of console",
+          "description": "Display processor and hardware topology.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Graphical topology",
+          "command": "lstopo",
+          "description": "Open hardware topology visualization when supported.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hardware - XVideo Information",
+      "commands": [
+        {
+          "name": "Video acceleration information",
+          "command": "xvinfo",
+          "description": "Display XVideo extension information.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - Bulk Extractor",
+      "commands": [
+        {
+          "name": "Version",
+          "command": "bulk_extractor -V",
+          "description": "Display installed version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Scanner documentation",
+          "command": "bulk_extractor -h",
+          "description": "Display scanner configuration documentation.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - CAB Extract",
+      "commands": [
+        {
+          "name": "List CAB contents",
+          "command": "cabextract -l \"{archive}\"",
+          "description": "Display Microsoft cabinet archive contents.",
+          "working_directory": "",
+          "variables": [
+            "archive"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Test CAB archive",
+          "command": "cabextract -t \"{archive}\"",
+          "description": "Verify cabinet archive integrity.",
+          "working_directory": "",
+          "variables": [
+            "archive"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - Debian Archive",
+      "commands": [
+        {
+          "name": "Package information",
+          "command": "dpkg-deb -I \"{package_file}\"",
+          "description": "Inspect Debian package metadata.",
+          "working_directory": "",
+          "variables": [
+            "package_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Package contents",
+          "command": "dpkg-deb -c \"{package_file}\"",
+          "description": "Display files contained in a Debian package.",
+          "working_directory": "",
+          "variables": [
+            "package_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Package control fields",
+          "command": "dpkg-deb -f \"{package_file}\"",
+          "description": "Display Debian package control fields.",
+          "working_directory": "",
+          "variables": [
+            "package_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - DFXML",
+      "commands": [
+        {
+          "name": "Filesystem inventory",
+          "command": "fiwalk \"{disk_image}\"",
+          "description": "Inspect filesystem records in a local disk image.",
+          "working_directory": "",
+          "variables": [
+            "disk_image"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - Foremost",
+      "commands": [
+        {
+          "name": "Audit image contents",
+          "command": "foremost -w -i \"{disk_image}\" -o \"{new_output_directory}\"",
+          "description": "Generate an audit report for a local image.",
+          "working_directory": "",
+          "variables": [
+            "disk_image",
+            "new_output_directory"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Version",
+          "command": "foremost -V",
+          "description": "Display installed version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - Mactime",
+      "commands": [
+        {
+          "name": "Generate timeline",
+          "command": "mactime -b \"{body_file}\"",
+          "description": "Generate a timeline from existing filesystem timestamp records.",
+          "working_directory": "",
+          "variables": [
+            "body_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "CSV timeline",
+          "command": "mactime -d -b \"{body_file}\"",
+          "description": "Display timeline records in CSV format.",
+          "working_directory": "",
+          "variables": [
+            "body_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - RPM Archive",
+      "commands": [
+        {
+          "name": "Package metadata",
+          "command": "rpm -qip \"{package_file}\"",
+          "description": "Inspect local RPM package metadata.",
+          "working_directory": "",
+          "variables": [
+            "package_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Package contents",
+          "command": "rpm -qlp \"{package_file}\"",
+          "description": "Display files contained in an RPM package.",
+          "working_directory": "",
+          "variables": [
+            "package_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Package requirements",
+          "command": "rpm -qpR \"{package_file}\"",
+          "description": "Display RPM package dependencies.",
+          "working_directory": "",
+          "variables": [
+            "package_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - Scalpel",
+      "commands": [
+        {
+          "name": "Audit image",
+          "command": "scalpel -p -o \"{new_output_directory}\" \"{disk_image}\"",
+          "description": "Perform an audit-only examination of a local image.",
+          "working_directory": "",
+          "variables": [
+            "new_output_directory",
+            "disk_image"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Help",
+          "command": "scalpel -h",
+          "description": "Display supported options.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - Sleuth Kit BLKLS",
+      "commands": [
+        {
+          "name": "Version",
+          "command": "blkls -V",
+          "description": "Display installed version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - Sleuth Kit TSK Gettimes",
+      "commands": [
+        {
+          "name": "Filesystem timeline",
+          "command": "tsk_gettimes \"{disk_image}\"",
+          "description": "Generate filesystem timestamp records from a local image.",
+          "working_directory": "",
+          "variables": [
+            "disk_image"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Version",
+          "command": "tsk_gettimes -V",
+          "description": "Display installed version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - Sleuth Kit TSK Recover",
+      "commands": [
+        {
+          "name": "Recover allocated files",
+          "command": "tsk_recover -a \"{disk_image}\" \"{new_output_directory}\"",
+          "description": "Recover allocated files from an authorized local disk image.",
+          "working_directory": "",
+          "variables": [
+            "disk_image",
+            "new_output_directory"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Version",
+          "command": "tsk_recover -V",
+          "description": "Display installed version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - XZCat",
+      "commands": [
+        {
+          "name": "Read compressed evidence",
+          "command": "xzcat \"{file}\"",
+          "description": "Display decompressed local file content.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - ZIP Information",
+      "commands": [
+        {
+          "name": "Archive inventory",
+          "command": "zipinfo \"{archive}\"",
+          "description": "Inspect ZIP archive entries.",
+          "working_directory": "",
+          "variables": [
+            "archive"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Detailed archive information",
+          "command": "zipinfo -v \"{archive}\"",
+          "description": "Display detailed ZIP metadata.",
+          "working_directory": "",
+          "variables": [
+            "archive"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Filenames only",
+          "command": "zipinfo -1 \"{archive}\"",
+          "description": "Display archive filenames.",
+          "working_directory": "",
+          "variables": [
+            "archive"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Network - Avahi Browse",
+      "commands": [
+        {
+          "name": "Local service announcements",
+          "command": "avahi-browse -a -t",
+          "description": "Display locally advertised mDNS services.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Network - IP Route Local",
+      "commands": [
+        {
+          "name": "Routing rules",
+          "command": "ip rule show",
+          "description": "Display local IPv4 routing policy.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "IPv6 routing rules",
+          "command": "ip -6 rule show",
+          "description": "Display local IPv6 routing policy.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "All routing tables",
+          "command": "ip route show table all",
+          "description": "Display local routing tables.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Network - MII Tool",
+      "commands": [
+        {
+          "name": "Ethernet link status",
+          "command": "mii-tool",
+          "description": "Inspect local Ethernet link status.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Detailed link information",
+          "command": "mii-tool -v",
+          "description": "Display detailed Ethernet link information.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Network - Networkctl",
+      "commands": [
+        {
+          "name": "Interface inventory",
+          "command": "networkctl list --no-pager",
+          "description": "Display local network interfaces.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Network status",
+          "command": "networkctl status --no-pager",
+          "description": "Display local network status.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Interface status",
+          "command": "networkctl status \"{interface}\" --no-pager",
+          "description": "Inspect a selected interface.",
+          "working_directory": "",
+          "variables": [
+            "interface"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Network - SAR",
+      "commands": [
+        {
+          "name": "Interface statistics",
+          "command": "sar -n DEV 1 5",
+          "description": "Collect local interface statistics.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "TCP statistics",
+          "command": "sar -n TCP 1 5",
+          "description": "Collect local TCP statistics.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Socket statistics",
+          "command": "sar -n SOCK 1 5",
+          "description": "Collect local socket statistics.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "CPU statistics",
+          "command": "sar -u 1 5",
+          "description": "Collect CPU utilization statistics.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Memory statistics",
+          "command": "sar -r 1 5",
+          "description": "Collect memory utilization statistics.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Network - TC Statistics",
+      "commands": [
+        {
+          "name": "Queue statistics",
+          "command": "tc -s qdisc show dev \"{interface}\"",
+          "description": "Inspect local traffic queue statistics.",
+          "working_directory": "",
+          "variables": [
+            "interface"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Class statistics",
+          "command": "tc -s class show dev \"{interface}\"",
+          "description": "Display local traffic class statistics.",
+          "working_directory": "",
+          "variables": [
+            "interface"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - APT Inventory",
+      "commands": [
+        {
+          "name": "Upgradeable packages",
+          "command": "apt list --upgradable",
+          "description": "Display packages with available upgrades.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Installed packages",
+          "command": "apt list --installed",
+          "description": "Display installed packages.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Package information",
+          "command": "apt show \"{package}\"",
+          "description": "Inspect package metadata.",
+          "working_directory": "",
+          "variables": [
+            "package"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - APT Maintenance",
+      "commands": [
+        {
+          "name": "Check dependencies",
+          "command": "apt-get check",
+          "description": "Check package dependency consistency.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Preview upgrade",
+          "command": "apt-get -s upgrade",
+          "description": "Simulate package upgrades without installing them.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Preview full upgrade",
+          "command": "apt-get -s dist-upgrade",
+          "description": "Simulate a full dependency-aware upgrade.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Preview autoremove",
+          "command": "apt-get -s autoremove",
+          "description": "Preview packages eligible for automatic removal.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - Capsh",
+      "commands": [
+        {
+          "name": "Current capabilities",
+          "command": "capsh --print",
+          "description": "Display current process capability configuration.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - Dpkg Audit",
+      "commands": [
+        {
+          "name": "Package consistency audit",
+          "command": "dpkg --audit",
+          "description": "Check for incomplete package installations.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Package verification",
+          "command": "dpkg --verify \"{package}\"",
+          "description": "Verify installed package files.",
+          "working_directory": "",
+          "variables": [
+            "package"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - GetPCaps",
+      "commands": [
+        {
+          "name": "Process capabilities",
+          "command": "getpcaps \"{pid}\"",
+          "description": "Inspect capabilities assigned to a local process.",
+          "working_directory": "",
+          "variables": [
+            "pid"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#285c50",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - IPCS",
+      "commands": [
+        {
+          "name": "IPC inventory",
+          "command": "ipcs -a",
+          "description": "Display local interprocess communication resources.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Shared memory",
+          "command": "ipcs -m",
+          "description": "Display shared memory segments.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Semaphore inventory",
+          "command": "ipcs -s",
+          "description": "Display semaphore resources.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Message queues",
+          "command": "ipcs -q",
+          "description": "Display message queue resources.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - LSIPC",
+      "commands": [
+        {
+          "name": "IPC overview",
+          "command": "lsipc",
+          "description": "Display interprocess communication resource information.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Shared memory details",
+          "command": "lsipc -m",
+          "description": "Display shared memory information.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - Needrestart",
+      "commands": [
+        {
+          "name": "Restart requirements",
+          "command": "needrestart -b -r l",
+          "description": "List services requiring restart without restarting them.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - Prlimit",
+      "commands": [
+        {
+          "name": "Current resource limits",
+          "command": "prlimit",
+          "description": "Display process resource limits.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Process resource limits",
+          "command": "prlimit --pid \"{pid}\"",
+          "description": "Inspect resource limits of a local process.",
+          "working_directory": "",
+          "variables": [
+            "pid"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - Systemd CGroup",
+      "commands": [
+        {
+          "name": "Control group tree",
+          "command": "systemd-cgls --no-pager",
+          "description": "Display local control group hierarchy.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - Systemd CGroup Top",
+      "commands": [
+        {
+          "name": "Resource snapshot",
+          "command": "systemd-cgtop -b -n 1",
+          "description": "Display control group resource consumption.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - Taskset",
+      "commands": [
+        {
+          "name": "Process CPU affinity",
+          "command": "taskset -pc \"{pid}\"",
+          "description": "Display CPU affinity of a local process.",
+          "working_directory": "",
+          "variables": [
+            "pid"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    }
+  ]
+}

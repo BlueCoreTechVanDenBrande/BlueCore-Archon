@@ -1,0 +1,2129 @@
+{
+  "format": "bluecore-archon",
+  "schema_version": 1,
+  "application_version": "1.0.0",
+  "exported_at": "2026-12-16T06:46:41.048419+01:00",
+  "scope": "all_profiles",
+  "profile_count": 52,
+  "command_count": 142,
+  "profiles": [
+    {
+      "name": "Cryptography - MD5",
+      "commands": [
+        {
+          "name": "Calculate checksum",
+          "command": "md5sum \"{file}\"",
+          "description": "Calculate MD5 file checksum.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Verify checksum manifest",
+          "command": "md5sum -c \"{manifest}\"",
+          "description": "Verify files against an existing checksum manifest.",
+          "working_directory": "",
+          "variables": [
+            "manifest"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cryptography - OpenSSL",
+      "commands": [
+        {
+          "name": "Version information",
+          "command": "openssl version -a",
+          "description": "Display OpenSSL build information.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Certificate information",
+          "command": "openssl x509 -in \"{certificate}\" -text -noout",
+          "description": "Inspect a local certificate.",
+          "working_directory": "",
+          "variables": [
+            "certificate"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "SHA-256 digest",
+          "command": "openssl dgst -sha256 \"{file}\"",
+          "description": "Calculate file digest.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Supported digests",
+          "command": "openssl list -digest-algorithms",
+          "description": "Display supported digest algorithms.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cryptography - SHA-1",
+      "commands": [
+        {
+          "name": "Calculate checksum",
+          "command": "sha1sum \"{file}\"",
+          "description": "Calculate SHA-1 file checksum.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Verify checksum manifest",
+          "command": "sha1sum -c \"{manifest}\"",
+          "description": "Verify files against an existing checksum manifest.",
+          "working_directory": "",
+          "variables": [
+            "manifest"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cryptography - SHA-256",
+      "commands": [
+        {
+          "name": "Calculate checksum",
+          "command": "sha256sum \"{file}\"",
+          "description": "Calculate SHA-256 file checksum.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Verify checksum manifest",
+          "command": "sha256sum -c \"{manifest}\"",
+          "description": "Verify files against an existing checksum manifest.",
+          "working_directory": "",
+          "variables": [
+            "manifest"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cryptography - SHA-512",
+      "commands": [
+        {
+          "name": "Calculate checksum",
+          "command": "sha512sum \"{file}\"",
+          "description": "Calculate SHA-512 file checksum.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Verify checksum manifest",
+          "command": "sha512sum -c \"{manifest}\"",
+          "description": "Verify files against an existing checksum manifest.",
+          "working_directory": "",
+          "variables": [
+            "manifest"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - Git",
+      "commands": [
+        {
+          "name": "Repository status",
+          "command": "git -C \"{repository}\" status",
+          "description": "Inspect repository status.",
+          "working_directory": "",
+          "variables": [
+            "repository"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Commit history",
+          "command": "git -C \"{repository}\" log --oneline -20",
+          "description": "Display recent commits.",
+          "working_directory": "",
+          "variables": [
+            "repository"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Local changes",
+          "command": "git -C \"{repository}\" diff",
+          "description": "Display working tree changes.",
+          "working_directory": "",
+          "variables": [
+            "repository"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Branches",
+          "command": "git -C \"{repository}\" branch -a",
+          "description": "Display known branches.",
+          "working_directory": "",
+          "variables": [
+            "repository"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - Objdump",
+      "commands": [
+        {
+          "name": "Binary information",
+          "command": "objdump -f \"{binary}\"",
+          "description": "Display object file information.",
+          "working_directory": "",
+          "variables": [
+            "binary"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Section headers",
+          "command": "objdump -h \"{binary}\"",
+          "description": "Display section headers.",
+          "working_directory": "",
+          "variables": [
+            "binary"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Disassembly",
+          "command": "objdump -d \"{binary}\"",
+          "description": "Inspect local binary instructions.",
+          "working_directory": "",
+          "variables": [
+            "binary"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - Python",
+      "commands": [
+        {
+          "name": "Python version",
+          "command": "python3 --version",
+          "description": "Display Python version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Check Python syntax",
+          "command": "python3 -m py_compile \"{file}\"",
+          "description": "Compile-check Python source.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Installed Python packages",
+          "command": "python3 -m pip list",
+          "description": "Display installed Python packages.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Development - Readelf",
+      "commands": [
+        {
+          "name": "ELF header",
+          "command": "readelf -h \"{binary}\"",
+          "description": "Inspect ELF header.",
+          "working_directory": "",
+          "variables": [
+            "binary"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "ELF sections",
+          "command": "readelf -S \"{binary}\"",
+          "description": "Display ELF sections.",
+          "working_directory": "",
+          "variables": [
+            "binary"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "ELF symbols",
+          "command": "readelf -s \"{binary}\"",
+          "description": "Display symbol table.",
+          "working_directory": "",
+          "variables": [
+            "binary"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Dynamic information",
+          "command": "readelf -d \"{binary}\"",
+          "description": "Display dynamic linking metadata.",
+          "working_directory": "",
+          "variables": [
+            "binary"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Files - Find",
+      "commands": [
+        {
+          "name": "Find by name",
+          "command": "find \"{directory}\" -type f -iname \"{pattern}\"",
+          "description": "Search local files by name.",
+          "working_directory": "",
+          "variables": [
+            "directory",
+            "pattern"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Find directories",
+          "command": "find \"{directory}\" -type d",
+          "description": "List local directories.",
+          "working_directory": "",
+          "variables": [
+            "directory"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Find large files",
+          "command": "find \"{directory}\" -type f -size +100M",
+          "description": "Find files larger than 100 MiB.",
+          "working_directory": "",
+          "variables": [
+            "directory"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Files - Grep",
+      "commands": [
+        {
+          "name": "Search text",
+          "command": "grep -n -- \"{text}\" \"{file}\"",
+          "description": "Search a local text file.",
+          "working_directory": "",
+          "variables": [
+            "text",
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Case-insensitive search",
+          "command": "grep -in -- \"{text}\" \"{file}\"",
+          "description": "Search without case sensitivity.",
+          "working_directory": "",
+          "variables": [
+            "text",
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Files - LS",
+      "commands": [
+        {
+          "name": "List directory",
+          "command": "ls -lah \"{directory}\"",
+          "description": "Display directory contents.",
+          "working_directory": "",
+          "variables": [
+            "directory"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Sort by size",
+          "command": "ls -lahS \"{directory}\"",
+          "description": "Sort files by size.",
+          "working_directory": "",
+          "variables": [
+            "directory"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Sort by time",
+          "command": "ls -laht \"{directory}\"",
+          "description": "Sort files by modification time.",
+          "working_directory": "",
+          "variables": [
+            "directory"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Files - Stat",
+      "commands": [
+        {
+          "name": "File information",
+          "command": "stat \"{file}\"",
+          "description": "Display file attributes.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Filesystem information",
+          "command": "stat -f \"{file}\"",
+          "description": "Display filesystem attributes.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Files - TAR",
+      "commands": [
+        {
+          "name": "Archive contents",
+          "command": "tar -tf \"{archive}\"",
+          "description": "List TAR archive contents.",
+          "working_directory": "",
+          "variables": [
+            "archive"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Detailed archive contents",
+          "command": "tar -tvf \"{archive}\"",
+          "description": "Display archive entry details.",
+          "working_directory": "",
+          "variables": [
+            "archive"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Files - Tree",
+      "commands": [
+        {
+          "name": "Directory tree",
+          "command": "tree -L 3 \"{directory}\"",
+          "description": "Display directory structure.",
+          "working_directory": "",
+          "variables": [
+            "directory"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Directory tree with hidden files",
+          "command": "tree -a -L 3 \"{directory}\"",
+          "description": "Include hidden files.",
+          "working_directory": "",
+          "variables": [
+            "directory"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Files - ZIP",
+      "commands": [
+        {
+          "name": "Archive contents",
+          "command": "unzip -l \"{archive}\"",
+          "description": "List ZIP archive contents.",
+          "working_directory": "",
+          "variables": [
+            "archive"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Verify archive",
+          "command": "unzip -t \"{archive}\"",
+          "description": "Test ZIP archive integrity.",
+          "working_directory": "",
+          "variables": [
+            "archive"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#286347",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hardware - LSBLK",
+      "commands": [
+        {
+          "name": "Storage devices",
+          "command": "lsblk",
+          "description": "Display block devices.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Filesystems",
+          "command": "lsblk -f",
+          "description": "Display filesystem information.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Storage details",
+          "command": "lsblk -o NAME,SIZE,TYPE,MODEL,TRAN,MOUNTPOINTS",
+          "description": "Display storage details.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hardware - LSCPU",
+      "commands": [
+        {
+          "name": "CPU information",
+          "command": "lscpu",
+          "description": "Display processor information.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "CPU topology",
+          "command": "lscpu -e",
+          "description": "Display processor topology.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hardware - LSPCI",
+      "commands": [
+        {
+          "name": "PCI devices",
+          "command": "lspci",
+          "description": "Display PCI hardware.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "PCI identifiers",
+          "command": "lspci -nn",
+          "description": "Display device identifiers.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Kernel drivers",
+          "command": "lspci -k",
+          "description": "Display hardware drivers.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "PCI topology",
+          "command": "lspci -t",
+          "description": "Display PCI device tree.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hardware - LSUSB",
+      "commands": [
+        {
+          "name": "USB devices",
+          "command": "lsusb",
+          "description": "Display connected USB devices.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "USB topology",
+          "command": "lsusb -t",
+          "description": "Display USB device tree.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hardware - Sensors",
+      "commands": [
+        {
+          "name": "Temperature sensors",
+          "command": "sensors",
+          "description": "Display hardware sensor readings.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Raw sensor values",
+          "command": "sensors -u",
+          "description": "Display raw sensor measurements.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hardware - UPower",
+      "commands": [
+        {
+          "name": "Power devices",
+          "command": "upower -e",
+          "description": "Display power devices.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Power information",
+          "command": "upower -d",
+          "description": "Display battery and power information.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#46566b",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - Binwalk",
+      "commands": [
+        {
+          "name": "Inspect file signatures",
+          "command": "binwalk \"{file}\"",
+          "description": "Identify embedded file signatures without extraction.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - Capinfos",
+      "commands": [
+        {
+          "name": "Capture information",
+          "command": "capinfos \"{capture_file}\"",
+          "description": "Display capture metadata and statistics.",
+          "working_directory": "",
+          "variables": [
+            "capture_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Capture hashes",
+          "command": "capinfos -H \"{capture_file}\"",
+          "description": "Calculate capture file hashes.",
+          "working_directory": "",
+          "variables": [
+            "capture_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - Dumpcap",
+      "commands": [
+        {
+          "name": "Available interfaces",
+          "command": "dumpcap -D",
+          "description": "Display available capture interfaces.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Version",
+          "command": "dumpcap --version",
+          "description": "Display installed version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - ExifTool",
+      "commands": [
+        {
+          "name": "Read metadata",
+          "command": "exiftool \"{file}\"",
+          "description": "Inspect file metadata.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Detailed metadata",
+          "command": "exiftool -a -G1 -s \"{file}\"",
+          "description": "Display grouped metadata.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "JSON metadata",
+          "command": "exiftool -j \"{file}\"",
+          "description": "Display metadata as JSON.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Supported formats",
+          "command": "exiftool -listf",
+          "description": "Display supported file formats.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - File",
+      "commands": [
+        {
+          "name": "Identify file",
+          "command": "file \"{file}\"",
+          "description": "Identify file type.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "MIME type",
+          "command": "file --mime-type \"{file}\"",
+          "description": "Display MIME type.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Detailed identification",
+          "command": "file -k \"{file}\"",
+          "description": "Continue file identification tests.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - Ghidra",
+      "commands": [
+        {
+          "name": "Launch Ghidra",
+          "command": "ghidra",
+          "description": "Open the Ghidra analysis environment.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#795326",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - Hashdeep",
+      "commands": [
+        {
+          "name": "Hash file",
+          "command": "hashdeep \"{file}\"",
+          "description": "Calculate file hashes.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Hash directory",
+          "command": "hashdeep -r \"{directory}\"",
+          "description": "Calculate hashes recursively.",
+          "working_directory": "",
+          "variables": [
+            "directory"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#365d78",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - Hexdump",
+      "commands": [
+        {
+          "name": "Hexadecimal view",
+          "command": "hexdump -C \"{file}\"",
+          "description": "Display file contents in hexadecimal.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "First 512 bytes",
+          "command": "hexdump -C -n 512 \"{file}\"",
+          "description": "Inspect the file header.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - Sleuth Kit FLS",
+      "commands": [
+        {
+          "name": "List image files",
+          "command": "fls \"{filesystem_image}\"",
+          "description": "List filesystem image entries.",
+          "working_directory": "",
+          "variables": [
+            "filesystem_image"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Recursive listing",
+          "command": "fls -r \"{filesystem_image}\"",
+          "description": "List image entries recursively.",
+          "working_directory": "",
+          "variables": [
+            "filesystem_image"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - Sleuth Kit FSSTAT",
+      "commands": [
+        {
+          "name": "Filesystem information",
+          "command": "fsstat \"{filesystem_image}\"",
+          "description": "Inspect filesystem metadata.",
+          "working_directory": "",
+          "variables": [
+            "filesystem_image"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Partition filesystem",
+          "command": "fsstat -o \"{sector_offset}\" \"{disk_image}\"",
+          "description": "Inspect a filesystem at a specified sector offset.",
+          "working_directory": "",
+          "variables": [
+            "sector_offset",
+            "disk_image"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - Sleuth Kit MMLS",
+      "commands": [
+        {
+          "name": "Partition layout",
+          "command": "mmls \"{disk_image}\"",
+          "description": "Inspect a disk image partition table.",
+          "working_directory": "",
+          "variables": [
+            "disk_image"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Version",
+          "command": "mmls -V",
+          "description": "Display installed version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - Strings",
+      "commands": [
+        {
+          "name": "Extract strings",
+          "command": "strings \"{file}\"",
+          "description": "Display printable strings.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Strings with offsets",
+          "command": "strings -t x \"{file}\"",
+          "description": "Display strings and hexadecimal offsets.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Long strings",
+          "command": "strings -n 12 \"{file}\"",
+          "description": "Display strings of at least 12 characters.",
+          "working_directory": "",
+          "variables": [
+            "file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - Tcpdump",
+      "commands": [
+        {
+          "name": "Read capture file",
+          "command": "tcpdump -nn -r \"{capture_file}\"",
+          "description": "Inspect an existing capture file.",
+          "working_directory": "",
+          "variables": [
+            "capture_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Detailed capture output",
+          "command": "tcpdump -nn -vv -r \"{capture_file}\"",
+          "description": "Display detailed offline packet information.",
+          "working_directory": "",
+          "variables": [
+            "capture_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "First 50 packets",
+          "command": "tcpdump -nn -c 50 -r \"{capture_file}\"",
+          "description": "Inspect the first 50 saved packets.",
+          "working_directory": "",
+          "variables": [
+            "capture_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Version",
+          "command": "tcpdump --version",
+          "description": "Display installed version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - TShark",
+      "commands": [
+        {
+          "name": "Read capture",
+          "command": "tshark -n -r \"{capture_file}\"",
+          "description": "Inspect an existing capture.",
+          "working_directory": "",
+          "variables": [
+            "capture_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Protocol hierarchy",
+          "command": "tshark -n -r \"{capture_file}\" -q -z io,phs",
+          "description": "Display protocol statistics.",
+          "working_directory": "",
+          "variables": [
+            "capture_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Packet statistics",
+          "command": "tshark -n -r \"{capture_file}\" -q -z io,stat,1",
+          "description": "Display offline packet statistics.",
+          "working_directory": "",
+          "variables": [
+            "capture_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Version",
+          "command": "tshark --version",
+          "description": "Display installed version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kali - Wireshark",
+      "commands": [
+        {
+          "name": "Launch Wireshark",
+          "command": "wireshark",
+          "description": "Open Wireshark.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Open capture file",
+          "command": "wireshark -r \"{capture_file}\"",
+          "description": "Open an existing packet capture.",
+          "working_directory": "",
+          "variables": [
+            "capture_file"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Version",
+          "command": "wireshark --version",
+          "description": "Display installed version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#61458a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Network - IP",
+      "commands": [
+        {
+          "name": "Network interfaces",
+          "command": "ip address show",
+          "description": "Display local interface addresses.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Interface statistics",
+          "command": "ip -s link show",
+          "description": "Display interface statistics.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Routing table",
+          "command": "ip route show",
+          "description": "Display IPv4 routing table.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "IPv6 routes",
+          "command": "ip -6 route show",
+          "description": "Display IPv6 routing table.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Neighbor cache",
+          "command": "ip neigh show",
+          "description": "Display existing neighbor cache.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Network - NetworkManager",
+      "commands": [
+        {
+          "name": "Device status",
+          "command": "nmcli device status",
+          "description": "Display network device status.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Active connections",
+          "command": "nmcli connection show --active",
+          "description": "Display active connections.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Saved connections",
+          "command": "nmcli connection show",
+          "description": "Display saved connections.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "General status",
+          "command": "nmcli general status",
+          "description": "Display NetworkManager status.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Network - Ping",
+      "commands": [
+        {
+          "name": "Localhost test",
+          "command": "ping -c 4 127.0.0.1",
+          "description": "Test local IPv4 connectivity.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "IPv6 localhost",
+          "command": "ping -6 -c 4 ::1",
+          "description": "Test local IPv6 connectivity.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Network - SS",
+      "commands": [
+        {
+          "name": "Listening sockets",
+          "command": "ss -tuln",
+          "description": "Display local listening sockets.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "TCP connections",
+          "command": "ss -tn",
+          "description": "Display local TCP connections.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Socket summary",
+          "command": "ss -s",
+          "description": "Display socket statistics.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Local Unix sockets",
+          "command": "ss -xl",
+          "description": "Display local Unix sockets.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Network - WireGuard",
+      "commands": [
+        {
+          "name": "VPN status",
+          "command": "wg show",
+          "description": "Display WireGuard status when permissions allow.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "WireGuard version",
+          "command": "wg --version",
+          "description": "Display installed version.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#164d65",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - APT Cache",
+      "commands": [
+        {
+          "name": "Search packages",
+          "command": "apt-cache search \"{keyword}\"",
+          "description": "Search package metadata.",
+          "working_directory": "",
+          "variables": [
+            "keyword"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Package policy",
+          "command": "apt-cache policy \"{package}\"",
+          "description": "Inspect package versions.",
+          "working_directory": "",
+          "variables": [
+            "package"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Package details",
+          "command": "apt-cache show \"{package}\"",
+          "description": "Display package metadata.",
+          "working_directory": "",
+          "variables": [
+            "package"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - Disk Free",
+      "commands": [
+        {
+          "name": "Disk usage",
+          "command": "df -h",
+          "description": "Display filesystem usage.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Filesystem types",
+          "command": "df -Th",
+          "description": "Display filesystem types.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Inode usage",
+          "command": "df -ih",
+          "description": "Display inode utilization.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - Disk Usage",
+      "commands": [
+        {
+          "name": "Directory size",
+          "command": "du -sh \"{directory}\"",
+          "description": "Calculate directory size.",
+          "working_directory": "",
+          "variables": [
+            "directory"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Directory breakdown",
+          "command": "du -h --max-depth=1 \"{directory}\"",
+          "description": "Display subdirectory sizes.",
+          "working_directory": "",
+          "variables": [
+            "directory"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - Dpkg",
+      "commands": [
+        {
+          "name": "Installed packages",
+          "command": "dpkg -l",
+          "description": "Display package inventory.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Package information",
+          "command": "dpkg -s \"{package}\"",
+          "description": "Inspect installed package.",
+          "working_directory": "",
+          "variables": [
+            "package"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Package files",
+          "command": "dpkg -L \"{package}\"",
+          "description": "Display installed package files.",
+          "working_directory": "",
+          "variables": [
+            "package"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - Free Memory",
+      "commands": [
+        {
+          "name": "Memory overview",
+          "command": "free -h",
+          "description": "Display RAM and swap usage.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Detailed memory",
+          "command": "free -wh",
+          "description": "Display detailed memory statistics.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - Journalctl",
+      "commands": [
+        {
+          "name": "Recent logs",
+          "command": "journalctl -n 100 --no-pager",
+          "description": "Display recent system logs.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Current boot",
+          "command": "journalctl -b --no-pager",
+          "description": "Display current boot logs.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Recent errors",
+          "command": "journalctl -p err -n 100 --no-pager",
+          "description": "Display recent errors.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Service logs",
+          "command": "journalctl -u \"{service}\" -n 100 --no-pager",
+          "description": "Inspect service logs.",
+          "working_directory": "",
+          "variables": [
+            "service"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - Processes",
+      "commands": [
+        {
+          "name": "All processes",
+          "command": "ps aux",
+          "description": "Display running processes.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Process tree",
+          "command": "ps -ef --forest",
+          "description": "Display process hierarchy.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "CPU usage",
+          "command": "ps aux --sort=-%cpu",
+          "description": "Sort processes by CPU usage.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Memory usage",
+          "command": "ps aux --sort=-%mem",
+          "description": "Sort processes by memory usage.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - Systemctl",
+      "commands": [
+        {
+          "name": "Running services",
+          "command": "systemctl list-units --type=service --state=running --no-pager",
+          "description": "Display running services.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Failed services",
+          "command": "systemctl --failed --no-pager",
+          "description": "Display failed services.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Service status",
+          "command": "systemctl status \"{service}\" --no-pager",
+          "description": "Inspect a service.",
+          "working_directory": "",
+          "variables": [
+            "service"
+          ],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Installed services",
+          "command": "systemctl list-unit-files --type=service --no-pager",
+          "description": "Display service inventory.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - Uname",
+      "commands": [
+        {
+          "name": "System information",
+          "command": "uname -a",
+          "description": "Display kernel information.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Kernel release",
+          "command": "uname -r",
+          "description": "Display kernel release.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Architecture",
+          "command": "uname -m",
+          "description": "Display hardware architecture.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    },
+    {
+      "name": "System - Uptime",
+      "commands": [
+        {
+          "name": "System uptime",
+          "command": "uptime",
+          "description": "Display uptime and load.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Readable uptime",
+          "command": "uptime -p",
+          "description": "Display readable uptime.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        },
+        {
+          "name": "Boot time",
+          "command": "uptime -s",
+          "description": "Display system boot time.",
+          "working_directory": "",
+          "variables": [],
+          "favorite": false,
+          "appearance": {
+            "color": "#17527a",
+            "icon": "None"
+          }
+        }
+      ]
+    }
+  ]
+}

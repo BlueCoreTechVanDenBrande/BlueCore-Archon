@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="512" height="512"
+     viewBox="0 0 512 512">
+
+  <defs>
+
+    <linearGradient id="background"
+                    x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#152b40"/>
+      <stop offset="0.5" stop-color="#080f1b"/>
+      <stop offset="1" stop-color="#02060c"/>
+    </linearGradient>
+
+    <linearGradient id="metal"
+                    x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e1f5ff"/>
+      <stop offset="0.25" stop-color="#7096b5"/>
+      <stop offset="0.5" stop-color="#243c54"/>
+      <stop offset="0.75" stop-color="#a4c9df"/>
+      <stop offset="1" stop-color="#304c65"/>
+    </linearGradient>
+
+    <linearGradient id="electric"
+                    x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b6f7ff"/>
+      <stop offset="0.35" stop-color="#27caff"/>
+      <stop offset="0.7" stop-color="#087bff"/>
+      <stop offset="1" stop-color="#1244ae"/>
+    </linearGradient>
+
+    <radialGradient id="core">
+      <stop offset="0" stop-color="#126ac5"
+            stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#07111d"
+            stop-opacity="0"/>
+    </radialGradient>
+
+  </defs>
+
+  <!-- Main armored shield -->
+
+  <path d="M256 18
+           L461 95
+           L438 318
+           L394 392
+           L256 494
+           L118 392
+           L74 318
+           L51 95 Z"
+        fill="#02060c"
+        stroke="#0a345d"
+        stroke-width="14"/>
+
+  <path d="M256 29
+           L449 102
+           L426 313
+           L384 383
+           L256 480
+           L128 383
+           L86 313
+           L63 102 Z"
+        fill="url(#metal)"
+        stroke="url(#electric)"
+        stroke-width="5"/>
+
+  <!-- Inner shield -->
+
+  <path d="M256 55
+           L422 118
+           L401 304
+           L362 367
+           L256 448
+           L150 367
+           L111 304
+           L90 118 Z"
+        fill="url(#background)"
+        stroke="#07121f"
+        stroke-width="8"/>
+
+  <path d="M256 68
+           L409 126
+           L389 299
+           L352 358
+           L256 433
+           L160 358
+           L123 299
+           L103 126 Z"
+        fill="none"
+        stroke="#159cff"
+        stroke-width="3"/>
+
+  <circle cx="256" cy="240" r="175"
+          fill="url(#core)"/>
+
+  <!-- Circuit detailing -->
+
+  <g fill="none"
+     stroke="#1684ce"
+     stroke-width="3"
+     opacity="0.8">
+
+    <path d="M120 151 H166 L188 129"/>
+    <path d="M392 151 H346 L324 129"/>
+
+    <path d="M133 280 H159 L182 303"/>
+    <path d="M379 280 H353 L330 303"/>
+
+    <path d="M172 363 L205 396 H231"/>
+    <path d="M340 363 L307 396 H281"/>
+
+  </g>
+
+  <g fill="#55dfff">
+    <circle cx="188" cy="129" r="5"/>
+    <circle cx="324" cy="129" r="5"/>
+    <circle cx="182" cy="303" r="5"/>
+    <circle cx="330" cy="303" r="5"/>
+  </g>
+
+  <!-- Archon A: outer illumination -->
+
+  <path d="M256 107
+           L378 340
+           H314
+           L256 218
+           L198 340
+           H134 Z"
+        fill="#087dff"
+        opacity="0.22"
+        stroke="#087dff"
+        stroke-width="22"
+        stroke-linejoin="round"/>
+
+  <!-- Archon A: metallic body -->
+
+  <path d="M256 107
+           L378 340
+           H314
+           L256 218
+           L198 340
+           H134 Z"
+        fill="url(#metal)"
+        stroke="url(#electric)"
+        stroke-width="6"
+        stroke-linejoin="round"/>
+
+  <!-- Illuminated central crossbar -->
+
+  <path d="M207 281
+           H305
+           L321 313
+           H191 Z"
+        fill="url(#electric)"
+        stroke="#b0edff"
+        stroke-width="2"/>
+
+  <!-- Upper bevel -->
+
+  <path d="M256 121 L151 327"
+        fill="none"
+        stroke="#d4f6ff"
+        stroke-width="4"
+        opacity="0.85"/>
+
+  <!-- Lower power emblem -->
+
+  <path d="M256 365
+           L274 383
+           L256 401
+           L238 383 Z"
+        fill="#0b81e5"
+        stroke="#7de8ff"
+        stroke-width="3"/>
+
+  <path d="M256 373
+           L266 383
+           L256 393
+           L246 383 Z"
+        fill="#d3faff"/>
+
+</svg>
