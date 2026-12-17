@@ -25,6 +25,38 @@ Organize terminal commands into reusable profiles,
 configure parameters, create customizable command buttons
 and manage independent terminal sessions from one interface.
 
+## Screenshots
+
+### Main interface
+
+![BlueCore Archon](screenshots/01-main-interface.png)
+
+### Command management and customization
+
+| Command list | Button view |
+| --- | --- |
+| ![Command list](screenshots/02-command-list.png) | ![Button view](screenshots/03-button-view.png) |
+
+| Custom colors and icons | Advanced variables |
+| --- | --- |
+| ![Customization](screenshots/04-custom-colors-icons.png) | ![Variables](screenshots/05-command-variables.png) |
+
+### Workflows and libraries
+
+| Maintenance workflows | Library import |
+| --- | --- |
+| ![Workflows](screenshots/06-maintenance-workflows.png) | ![Library import](screenshots/07-library-import.png) |
+
+### Additional features
+
+| Execution history | Keyboard shortcuts |
+| --- | --- |
+| ![History](screenshots/08-execution-history.png) | ![Shortcuts](screenshots/09-keyboard-shortcuts.png) |
+
+### About BlueCore Archon
+
+![About Archon](screenshots/10-about-archon.png)
+
 ## Features
 
 - Profile and command management
