@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080e18">
+    <meta name="description" content="BlueCore Archon is an open-source graphical Linux command manager by BlueCore Tech.">
+    <title>BlueCore Archon | BlueCore Tech</title>
+    <link rel="icon" href="assets/archon.svg">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <nav class="container">
+        <a class="brand" href="#">
+            <img src="assets/archon.svg" alt="">
+            BLUECORE ARCHON
+        </a>
+        <div class="nav-links">
+            <a href="#features">Features</a>
+            <a href="#screenshots">Screenshots</a>
+            <a href="#libraries">Libraries</a>
+            <a href="#installation">Installation</a>
+            <a href="https://github.com/BlueCoreTechVanDenBrande/BlueCore-Archon">GitHub</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero container">
+    <div class="hero-content">
+        <span class="eyebrow">BLUECORE TECH SOFTWARE</span>
+        <h1>BLUECORE<br><span>ARCHON</span></h1>
+        <h2>DEFINE. CONTROL. EXECUTE.</h2>
+        <p>Take control of your Linux workflow.
+        Organize commands, configure dynamic variables,
+        manage processes and build your own command library
+        through one powerful graphical interface.</p>
+
+        <div class="actions">
+            <a class="button primary"
+               href="https://github.com/BlueCoreTechVanDenBrande/BlueCore-Archon/archive/refs/heads/main.zip">
+                Download Archon
+            </a>
+            <a class="button"
+               href="https://github.com/BlueCoreTechVanDenBrande/BlueCore-Archon">
+                View Source
+            </a>
+        </div>
+        <p class="small">Linux · Python · PyQt6 · MIT License</p>
+    </div>
+
+    <div class="hero-logo">
+        <img src="assets/archon.svg" alt="BlueCore Archon shield">
+    </div>
+</section>
+
+<section class="stats container">
+    <article><strong>1.1.0</strong><span>Current version</span></article>
+    <article><strong>852</strong><span>Regression tests passed</span></article>
+    <article><strong>7</strong><span>Command libraries</span></article>
+    <article><strong>8</strong><span>Terminal sessions</span></article>
+</section>
+
+<section id="features" class="container section">
+    <span class="eyebrow">ENGINEERED FOR CONTROL</span>
+    <h2>One interface. Your commands.</h2>
+    <p class="intro">Built for Linux enthusiasts, developers,
+    system administrators and technical professionals.</p>
+
+    <div class="feature-grid">
+        <article class="panel">
+            <span class="feature-icon">01</span>
+            <h3>Command profiles</h3>
+            <p>Create, organize, duplicate and manage reusable
+            commands in collapsible profile categories.</p>
+        </article>
+        <article class="panel">
+            <span class="feature-icon">02</span>
+            <h3>Custom command buttons</h3>
+            <p>Switch between list and button views.
+            Personalize commands with colors and icons.</p>
+        </article>
+        <article class="panel">
+            <span class="feature-icon">03</span>
+            <h3>Dynamic variables</h3>
+            <p>Seven configurable input types, including text,
+            files, folders, numbers, dropdowns and Boolean values.</p>
+        </article>
+        <article class="panel">
+            <span class="feature-icon">04</span>
+            <h3>Multiple terminals</h3>
+            <p>Run up to eight independent terminal sessions
+            with live output and process controls.</p>
+        </article>
+        <article class="panel">
+            <span class="feature-icon">05</span>
+            <h3>Quick commands</h3>
+            <p>Execute one-off commands without creating
+            permanent command profiles.</p>
+        </article>
+        <article class="panel">
+            <span class="feature-icon">06</span>
+            <h3>Execution history</h3>
+            <p>Review previous executions, exit codes,
+            durations and command results.</p>
+        </article>
+        <article class="panel">
+            <span class="feature-icon">07</span>
+            <h3>Maintenance workflows</h3>
+            <p>Build ordered local system-information workflows
+            with progress monitoring and error handling.</p>
+        </article>
+        <article class="panel">
+            <span class="feature-icon">08</span>
+            <h3>Portable profiles</h3>
+            <p>Import and export JSON profiles, categories
+            and persistent variable configurations.</p>
+        </article>
+        <article class="panel">
+            <span class="feature-icon">09</span>
+            <h3>Personal productivity</h3>
+            <p>Favorites, search, custom keyboard shortcuts,
+            external terminals and TXT or HTML output export.</p>
+        </article>
+    </div>
+</section>
+
+<section id="screenshots" class="container section">
+    <span class="eyebrow">APPLICATION SHOWCASE</span>
+    <h2>Archon in action</h2>
+    <p class="intro">Explore the real BlueCore Archon interface.
+    Select a screenshot to enlarge it.</p>
+    <div id="gallery" class="gallery"></div>
+</section>
+
+<section id="libraries" class="container section">
+    <span class="eyebrow">EXPAND YOUR WORKSPACE</span>
+    <h2>Command libraries</h2>
+    <p class="intro">Seven optional importable libraries for
+    Linux and Kali Linux. Review command definitions before use.</p>
+    <div id="library-grid" class="library-grid"></div>
+    <p class="small">Libraries do not install third-party tools
+    or automatically execute commands.</p>
+</section>
+
+<section id="installation" class="container section">
+    <span class="eyebrow">GET STARTED</span>
+    <h2>Installation</h2>
+
+    <div class="installation-grid">
+        <article class="panel">
+            <h3>01. Install dependencies</h3>
+            <p>Kali Linux and Debian-based distributions.</p>
+            <div class="codebox">
+                <pre><code>sudo apt install python3 python3-pyqt6 git</code></pre>
+                <button class="copy">Copy</button>
+            </div>
+        </article>
+        <article class="panel">
+            <h3>02. Download the source</h3>
+            <div class="codebox">
+                <pre><code>git clone https://github.com/BlueCoreTechVanDenBrande/BlueCore-Archon.git
+cd BlueCore-Archon</code></pre>
+                <button class="copy">Copy</button>
+            </div>
+        </article>
+        <article class="panel">
+            <h3>03. Launch Archon</h3>
+            <div class="codebox">
+                <pre><code>python3 BlueCore_Archon.py</code></pre>
+                <button class="copy">Copy</button>
+            </div>
+        </article>
+        <article class="panel">
+            <h3>04. Import libraries</h3>
+            <p>Open the Import dialog, select a JSON file
+            from ArchonLibrary, review the preview and confirm.</p>
+        </article>
+    </div>
+</section>
+
+<section class="container section final-section">
+    <img src="assets/archon.svg" alt="Archon">
+    <h2>Your system. Your workflow. Your control.</h2>
+    <p>Free and open-source software by BlueCore Tech.</p>
+    <a class="button primary"
+       href="https://github.com/BlueCoreTechVanDenBrande/BlueCore-Archon">
+       Explore the repository
+    </a>
+</section>
+
+</main>
+
+<footer>
+    <div class="container footer-content">
+        <div>
+            <strong>BLUECORE TECH</strong>
+            <p>ENGINEERED FOR CONTROL</p>
+        </div>
+        <div>
+            <a href="https://github.com/BlueCoreTechVanDenBrande">GitHub</a>
+            <a href="https://github.com/BlueCoreTechVanDenBrande/BlueCore-Archon/blob/main/LICENSE">MIT License</a>
+            <p>Copyright © 2026 BlueCore Tech.</p>
+        </div>
+    </div>
+</footer>
+
+<dialog id="lightbox">
+    <button id="close-lightbox" aria-label="Close screenshot">×</button>
+    <img id="lightbox-image" alt="">
+    <p id="lightbox-caption"></p>
+</dialog>
+
+</body>
+</html>
